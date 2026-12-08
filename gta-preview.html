@@ -3267,5 +3267,93 @@ document.documentElement.style.setProperty('--gta-ui','1');
 (()=>{document.querySelectorAll('.gta-slogan').forEach(n=>n.remove());})();
 </script>
 
+
+<style id="gta-full-world-v7">
+@import url('https://fonts.googleapis.com/css2?family=Bangers&family=Permanent+Marker&family=Roboto+Condensed:wght@400;500;600;700;800;900&display=swap');
+:root{--bg:#090713!important;--ink:#fff!important;--red:#ff2d91!important;--gold:#ffd52f!important;--mute:#e2d4ee!important;--line:#ffffff36!important;--gta-pink:#ff2d91;--gta-orange:#ff744b;--gta-gold:#ffd52f;--gta-cyan:#50e6ed;--gta-purple:#32134c}
+html{background:#090713!important;scroll-padding-top:90px}
+body{background:radial-gradient(ellipse at 75% 5%,#7d315e 0,transparent 35%),linear-gradient(180deg,#21112f 0%,#10091d 45%,#080713 100%)!important;color:#fff!important;font-family:'Roboto Condensed',Arial,sans-serif!important}
+body:before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.28;background:repeating-linear-gradient(90deg,transparent 0 7.8%,#ffffff12 8% 8.1%,transparent 8.3% 16%),linear-gradient(180deg,transparent 0 68%,#ff754b22 68.2%,transparent 68.5%)}
+.nav{background:#090713f2!important;border-bottom:3px solid var(--gta-pink)!important;box-shadow:0 6px 0 #07050b!important}
+.logo{font:34px/.9 'Bangers',Impact,sans-serif!important;letter-spacing:.05em!important;color:#fff!important;text-shadow:3px 3px 0 #090713,6px 6px 0 var(--gta-pink)!important}
+.nav nav a,.tabbar a{font:800 13px 'Roboto Condensed',sans-serif!important;color:#fff!important;letter-spacing:.12em!important}
+.nav nav a:hover,.tabbar a:hover{color:var(--gta-gold)!important}
+.lang-switch{background:#160d25!important;border:2px solid var(--gta-cyan)!important;color:#fff!important}
+.lang-switch button{color:#fff!important}
+.btn{background:#110b1d!important;color:#fff!important;border:2px solid #fff!important;box-shadow:4px 4px 0 #080610!important;font:900 14px 'Roboto Condensed',sans-serif!important;letter-spacing:.08em!important}
+.btn.red{background:var(--gta-pink)!important;border-color:#fff!important;color:#fff!important;box-shadow:4px 4px 0 #090713,6px 6px 0 var(--gta-cyan)!important}
+.btn:hover{transform:translate(-2px,-2px)!important}
+#app{position:relative}
+#app .hero{position:relative;isolation:isolate;min-height:min(880px,calc(100svh - 70px))!important;padding:clamp(48px,8vw,110px) max(24px,5vw)!important;display:flex!important;flex-direction:column!important;justify-content:center!important;align-items:flex-start!important;overflow:hidden!important;background:linear-gradient(90deg,#10091df5 0%,#170c26e8 42%,#170c2660 75%,#170c2630 100%),radial-gradient(ellipse at 80% 20%,#fa7b68 0,transparent 43%),linear-gradient(140deg,#211039,#57234f 60%,#ed704f)!important;border-bottom:6px solid transparent!important;border-image:linear-gradient(90deg,var(--gta-cyan),var(--gta-pink),var(--gta-gold)) 1!important}
+#app .hero:before{content:"VICE CITY  /  PLAYER ONE  /  CAIRO, EGYPT"!important;position:absolute;top:24px;right:24px;color:var(--gta-cyan);font:900 11px 'Roboto Condensed',sans-serif;letter-spacing:.2em;text-shadow:0 0 14px #50e6ed;z-index:4}
+#app .hero:after{content:"";position:absolute;inset:auto 0 0;height:5px;background:linear-gradient(90deg,var(--gta-cyan),var(--gta-pink),var(--gta-gold));z-index:4}
+#app .hero .rec{position:relative;z-index:3;background:#090713dd;border:2px solid var(--gta-cyan);padding:9px 13px;color:var(--gta-cyan)!important;box-shadow:5px 5px 0 var(--gta-pink);font:900 12px 'Roboto Condensed',sans-serif!important}
+#app .hero h1{position:relative;z-index:3;max-width:720px;color:#fff!important;font:400 clamp(74px,13vw,170px)/.78 'Bangers',Impact,sans-serif!important;letter-spacing:.015em!important;margin:28px 0 22px!important;text-shadow:4px 4px 0 #090713,8px 8px 0 var(--gta-pink),-2px -2px 0 var(--gta-cyan)!important}
+#app .hero .cred{position:relative;z-index:3;color:var(--gta-gold)!important;font:italic 700 clamp(18px,2.5vw,28px) 'Permanent Marker',cursive!important;text-shadow:2px 3px #090713!important}
+#app .hero .roles{position:relative;z-index:3;max-width:570px;padding:13px 16px!important;background:#10091ddd!important;border-left:6px solid var(--gta-cyan)!important;box-shadow:5px 5px 0 var(--gta-pink)!important;color:#fff!important;font:800 14px/1.65 'Roboto Condensed',sans-serif!important;letter-spacing:.1em!important}
+#app .hero .cta{position:relative;z-index:5;gap:14px!important}
+#app .hero-art{display:block!important;position:absolute!important;z-index:2!important;right:2%!important;bottom:0!important;width:min(49%,650px)!important;height:90%!important;pointer-events:none!important}
+#app .hero-art img{width:100%!important;height:100%!important;object-fit:contain!important;object-position:center bottom!important;filter:drop-shadow(10px 12px 0 #090713)!important}
+#app .hero-art .art-burst{display:none!important}
+#app .hero-art .art-stamp{display:none!important}
+#app .cover-lines{display:none!important}
+#app .hero-props{opacity:.22!important;z-index:1!important}
+#app .mq{background:#090713!important;border-block:2px solid var(--gta-pink)!important;padding:17px 0!important}
+#app .mq-t{font:34px 'Bangers',Impact,sans-serif!important;color:var(--gta-gold)!important;text-shadow:2px 2px #090713!important}
+#app .mq-t b{color:var(--gta-cyan)!important}
+#app .sec{position:relative!important;padding:clamp(58px,8vw,100px) 0!important;border-bottom:3px solid #ffffff22!important;background:linear-gradient(145deg,#120b20f5,#211137ed)!important;overflow:hidden}
+#app .sec:nth-of-type(even){background:linear-gradient(130deg,#1c1030,#100b1c)!important}
+#app .sec:before{content:"";position:absolute;top:0;left:0;width:100%;height:5px;background:linear-gradient(90deg,var(--gta-pink),var(--gta-orange),var(--gta-gold),var(--gta-cyan))}
+#app .sec .wrap{position:relative;z-index:1}
+#app .sec .slate,.slate{display:inline-flex!important;align-items:center!important;background:#090713!important;border:2px solid var(--gta-cyan)!important;color:var(--gta-cyan)!important;padding:8px 12px!important;box-shadow:4px 4px 0 var(--gta-pink)!important;font:900 12px 'Roboto Condensed',sans-serif!important;letter-spacing:.15em!important}
+#app .sec h2,#app h2{color:#fff!important;font:400 clamp(52px,9vw,105px)/.86 'Bangers',Impact,sans-serif!important;letter-spacing:.025em!important;text-shadow:4px 4px 0 #090713,7px 7px 0 var(--gta-pink)!important}
+#app .sec .sub{max-width:720px;color:#f0dfed!important;font:italic 22px/1.45 'Roboto Condensed',sans-serif!important}
+#app .card,#app .case,#app .cl,#app .board,#app .shoot,#app .doc,#app .mat,#app .finfo,#app .stat,#app .about{background:linear-gradient(145deg,#321a4a,#100b1c)!important;color:#fff!important;border:2px solid #ffffffb0!important;border-radius:2px!important;box-shadow:5px 5px 0 #090713!important}
+#app .card:nth-child(4n+1),#app .case:nth-child(4n+1),#app .cl:nth-child(4n+1){border-top:6px solid var(--gta-pink)!important}
+#app .card:nth-child(4n+2),#app .case:nth-child(4n+2),#app .cl:nth-child(4n+2){border-top:6px solid var(--gta-cyan)!important}
+#app .card:nth-child(4n+3),#app .case:nth-child(4n+3),#app .cl:nth-child(4n+3){border-top:6px solid var(--gta-gold)!important}
+#app .card:nth-child(4n+4),#app .case:nth-child(4n+4),#app .cl:nth-child(4n+4){border-top:6px solid var(--gta-orange)!important}
+#app .card h3,#app .case h3,#app .board h3,#app .finfo h3,#app .cl .nm,#app .mat b,#app .doc .dt{color:#fff!important;font:400 30px/1 'Bangers',Impact,sans-serif!important;letter-spacing:.03em!important;text-shadow:2px 2px #090713!important}
+#app .card p,#app .case dd,#app .bio p,#app .finfo p,#app .shoot p{color:#f6eaf6!important;font:500 16px/1.75 'Roboto Condensed',sans-serif!important;text-shadow:none!important;opacity:1!important}
+#app .meta,#app .k,#app .dt,#app .gt,#app .role,#app .category{color:var(--gta-cyan)!important;font:800 11px 'Roboto Condensed',sans-serif!important;letter-spacing:.12em!important}
+#app .sec a,#app .doc a,#app .cl .go{color:var(--gta-gold)!important}
+#app .vid,#app .portrait,#app .gf,#app .shoot,#app .mat{border:3px solid #fff!important;box-shadow:5px 5px 0 var(--gta-pink)!important;border-radius:2px!important}
+#app .ph{background:linear-gradient(135deg,#30164a,#100b1c)!important;color:#fff!important}
+#app .play{background:var(--gta-pink)!important;border:2px solid #fff!important}
+#app .tags span{background:#160d26!important;color:var(--gta-cyan)!important;border:1px solid var(--gta-cyan)!important}
+#app .docs .doc{background:#180d28!important}
+#app .contact{background:linear-gradient(145deg,#28133f,#0a0712)!important}
+#app .tabbar{background:#090713f7!important;border:2px solid #fff!important;border-bottom:0!important;box-shadow:0 -4px 0 var(--gta-pink)!important}
+#app .tabbar a{color:#fff!important;font:900 12px 'Roboto Condensed',sans-serif!important}
+footer{background:#080610!important;color:#d7c6e2!important;border-top:3px solid var(--gta-cyan)!important;padding-bottom:90px!important}
+.gta-slogan{display:none!important}
+@media(max-width:760px){
+ .nav{padding:10px 13px!important;min-height:62px!important}
+ .logo{font-size:29px!important}
+ .nav>.btn{display:none!important}
+ #app .hero{min-height:calc(100svh - 60px)!important;padding:35px 18px 260px!important;justify-content:flex-start!important;background:linear-gradient(180deg,#160b25ee 0%,#160b25d9 45%,#160b2580 100%),radial-gradient(ellipse at 70% 20%,#e96b73,#32133f 65%)!important}
+ #app .hero:before{top:12px!important;right:12px!important;font-size:8px!important}
+ #app .hero h1{font-size:clamp(64px,18vw,104px)!important;margin:24px 0 18px!important;max-width:100%!important}
+ #app .hero .cred{font-size:17px!important}
+ #app .hero .roles{font-size:12px!important;line-height:1.55!important;padding:10px!important;margin:9px 0 18px!important}
+ #app .hero-art{width:82%!important;height:47%!important;right:2%!important;bottom:0!important}
+ #app .hero .cta{width:100%!important;gap:10px!important}
+ #app .hero .cta .btn{flex:1 1 135px!important;text-align:center!important;padding:12px 8px!important;font-size:12px!important}
+ #app .sec{padding:56px 0!important}
+ #app .sec h2,#app h2{font-size:clamp(48px,14vw,72px)!important}
+ #app .sec .sub{font-size:18px!important}
+ #app .card,#app .case,#app .cl,#app .board,#app .shoot,#app .doc,#app .mat{padding:15px!important}
+ #app .tabbar{padding:12px 4px calc(12px + env(safe-area-inset-bottom))!important}
+ #app .tabbar a{font-size:11px!important}
+}
+@media(prefers-reduced-motion:no-preference){
+ #app .card,#app .case,#app .cl,#app .tile{transition:transform .22s ease,box-shadow .22s ease!important}
+ #app .card:hover,#app .case:hover,#app .cl:hover{transform:translateY(-5px)!important;box-shadow:8px 8px 0 var(--gta-pink)!important}
+}
+</style>
+<script id="gta-full-world-v7-js">
+(()=>{document.querySelectorAll('.gta-slogan').forEach(n=>n.remove());document.querySelectorAll('.cover-lines').forEach(n=>n.remove());})();
+</script>
+
 </body>
 </html>
