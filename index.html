@@ -1873,6 +1873,24 @@ body::before,body::after{display:none!important}
 }
 </style>
 
+
+<style id="final-hide-ideas-comic-photo-frame">
+/* Final override: remove the Ideas That card, preserve POW, frame the portrait. */
+.hero-art > .cover-lines,
+.hero-art .cover-lines,
+.cover-lines,
+.cover-corner { display:none !important; visibility:hidden !important; }
+.hero-art { isolation:isolate !important; }
+.hero-art img {
+  box-sizing:border-box !important;
+  border:6px solid #f7ead2 !important;
+  outline:3px solid #17100f !important;
+  box-shadow:0 0 0 5px #e52d32, 10px 10px 0 #17100f !important;
+  object-fit:cover !important;
+  mask-image:none !important;
+}
+.hero-art .art-burst { z-index:5 !important; }
+</style>
 </head>
 <body>
 <header class="nav">
