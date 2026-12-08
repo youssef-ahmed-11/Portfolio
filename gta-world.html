@@ -171,7 +171,7 @@ const radio=$("radio"),btn=$("music-btn");btn.addEventListener("click",async()=>
  "GRAND THEFT AUTO: YOUSEF AHMED · LOS SANTOS TO CAIRO · ©":"جراند ثفت أوتو: يوسف أحمد · من لوس سانتوس للقاهرة · ©",
  "PLAYER":"الملف الشخصي","ALLIES":"العملاء","MISSIONS":"المشاريع","CONTACT":"تواصل"
  };
- const projectTitles=["مخبز بالمي","بذور اليقطين","تغطية فروع المولد","القاهرة القديمة","مخبز بالمي"];
+ const projectTitles=["Palmé Bakery","بذور اليقطين","تغطية فروع المولد","القاهرة القديمة","Palmé Bakery"];
  const projectDescs=[
  "ريل سينمائي لعملية تحضير الكرواسون في بالمي، مع التركيز على الحرفية والتفاصيل وإضاءة وردية تعكس هوية العلامة التجارية.",
  "عرض خطوات تحضير بذور اليقطين من البداية للنهاية.",
@@ -206,11 +206,11 @@ const radio=$("radio"),btn=$("music-btn");btn.addEventListener("click",async()=>
    document.querySelectorAll("#roles span").forEach(el=>{const x=originalText.get(el)||el.textContent;set(el,arText[x]||x)});
    document.querySelectorAll("#services span").forEach(el=>{const x=originalText.get(el)||el.textContent;set(el,arText[x]||x)});
    document.querySelectorAll("#projects .video").forEach((el,i)=>{const h=el.querySelector("h3"),p=el.querySelector(".card-body p");set(h,projectTitles[i]||h.textContent);set(p,projectDescs[i]||p.textContent);const meta=el.querySelector(".meta");set(meta,arText[originalText.get(meta)]||"عمل إبداعي")});
-   document.querySelectorAll("#cases .mission").forEach((el,i)=>{const summary=el.querySelector("summary");set(summary,(i===0?"بالمي":"روستو")+" · "+(i===0?"حواديت المولد":"استراتيجية 2025"));el.querySelectorAll(".mission-body p").forEach((p,j)=>set(p,caseAr[i]?.[j]??p.textContent))});
+   document.querySelectorAll("#cases .mission").forEach((el,i)=>{const summary=el.querySelector("summary");set(summary,(i===0?"Palmé Bakery":"rosto")+" · "+(i===0?"حواديت المولد":"استراتيجية 2025"));el.querySelectorAll(".mission-body p").forEach((p,j)=>set(p,caseAr[i]?.[j]??p.textContent))});
    document.querySelectorAll(".photo-group h3").forEach(el=>{const x=originalText.get(el)||el.textContent;set(el,shootNames[x]||x)});
    document.querySelectorAll(".gallery figcaption").forEach(el=>{const x=originalText.get(el)||el.textContent;set(el,captionAr[x]||x)});
-   document.querySelectorAll("#boards-list h3").forEach(el=>set(el,"بالمي · ريل الكرواسون"));
-   document.querySelectorAll("#boards-list .card-body>p").forEach(el=>set(el,"بالمي"));
+   document.querySelectorAll("#boards-list h3").forEach(el=>set(el,"Palmé Bakery · ريل الكرواسون"));
+   document.querySelectorAll("#boards-list .card-body>p").forEach(el=>set(el,"Palmé Bakery"));
    document.querySelectorAll(".client-work a small").forEach(el=>{const x=originalText.get(el)||el.textContent;set(el,arText[x]||"أعمال")});
   }else{
    for(const [el,val] of originalText)if(el.isConnected)el.textContent=val;
