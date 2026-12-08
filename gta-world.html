@@ -212,6 +212,63 @@ const radio=$("radio"),btn=$("music-btn");btn.addEventListener("click",async()=>
   }else{
    for(const [el,val] of originalText)if(el.isConnected)el.textContent=val;
   }
+
+  // Translate every remaining UI label and dynamic caption; client names and destinations stay untouched.
+  const extra={
+   "grand":"جراند","theft":"ثفت","auto":"أوتو","Portfolio":"البورتفوليو",
+   "Half Music":"نصفه موسيقى","Half Cinema":"نصفه سينما",
+   "MISSION":"مهمة","ARCHIVE":"الأرشيف","CREATIVE WORK":"عمل إبداعي","VISUAL INTEL":"مرجع بصري",
+   "CLIENT · COLLABORATOR":"عميل · شريك","View project":"عرض المشروع","Open work":"عرض العمل",
+   "7wadet el mwild":"حواديت المولد","July content plan":"خطة محتوى يوليو","last quarter":"الربع الأخير",
+   "ramadan":"رمضان","grammar":"قواعد اللغة","courses":"الكورسات",
+   "color reference":"مرجع الألوان","croissant shoot":"جلسة تصوير الكرواسون","pink vibes":"الأجواء الوردية","fruit Danish":"دانش الفاكهة",
+   "Creative reference":"مرجع إبداعي","Reference":"مرجع","Color":"لون","Inspiration":"إلهام",
+   "Instagram":"إنستجرام","LinkedIn":"لينكدإن","TAP TO START":"اضغط للتشغيل",
+   "10 Million +":"أكتر من ١٠ مليون +","Views":"مشاهدة"
+  };
+  const translateSimple=(selector,dict=extra)=>document.querySelectorAll(selector).forEach(el=>{
+   if(!originalText.has(el))originalText.set(el,el.textContent);
+   const old=originalText.get(el);
+   set(el,ar?(dict[old]||arText[old]||old):old);
+  });
+  translateSimple(".brand em");
+  translateSimple(".brand");
+  translateSimple(".hero-phrase");
+  translateSimple(".video .card-top span");
+  translateSimple(".video .meta");
+  translateSimple(".mission-body h4",{"THE CHALLENGE":"التحدي","THE IDEA":"الفكرة","EXECUTION":"التنفيذ","RESULTS":"النتائج"});
+  translateSimple(".photo-group .lead");
+  translateSimple("#boards-list .card-top");
+  translateSimple("#boards-list figcaption");
+  translateSimple(".client-note");
+  translateSimple(".contact-link");
+  translateSimple(".views div");
+  translateSimple(".music button");
+  translateSimple(".music small");
+  translateSimple("footer");
+  // Keep each client name exactly as supplied; translate only the descriptive action text.
+  document.querySelectorAll(".client-work a").forEach(a=>{
+   const small=a.querySelector("small");
+   if(small){
+    if(!originalText.has(small))originalText.set(small,small.textContent);
+    const old=originalText.get(small);
+    small.textContent=ar?(extra[old]||arText[old]||"أعمال"):old;
+   }
+   const textNode=[...a.childNodes].find(n=>n.nodeType===3&&n.textContent.trim());
+   if(textNode){
+    if(!originalText.has(textNode))originalText.set(textNode,textNode.textContent);
+    const old=originalText.get(textNode).trim();
+    const translated=ar?(extra[old]||arText[old]||old):old;
+    textNode.textContent=" "+translated+" ↗";
+   }
+  });
+  // Translate the small English captions and labels that are not headings.
+  document.querySelectorAll("#projects .card-top span").forEach((el,i)=>{
+   if(!originalText.has(el))originalText.set(el,el.textContent);
+   const old=originalText.get(el);
+   set(el,ar?(i%2===0?"مهمة "+String(Math.floor(i/2)+1).padStart(2,"0"):(old==="ARCHIVE"?"الأرشيف":old)):old);
+  });
+
   $("lang-toggle").textContent=ar?"English":"عربي";
   document.documentElement.lang=ar?"ar":"en";document.documentElement.dir=ar?"rtl":"ltr";
   document.body.classList.toggle("arabic",ar);
