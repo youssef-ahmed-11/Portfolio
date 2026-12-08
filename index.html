@@ -1844,24 +1844,32 @@ body::before,body::after{display:none!important}
 
 
 <style id="hero-comic-frame-adjustment">
-/* Keep the POW burst in its current position; lift the creator label off the portrait. */
-.hero-art .cover-lines{
-  top:-7%!important;
-  left:2%!important;
-  max-width:min(44%,260px)!important;
-  z-index:5!important;
-  transform:rotate(-2deg)!important;
+/* Remove the Ideas card completely; leave the POW burst untouched. */
+.hero-art .cover-lines{display:none!important}
+/* Turn the portrait into a bold comic-book panel. */
+.hero-art{isolation:isolate}
+.hero-art::after{
+  content:"";
+  position:absolute;
+  inset:2% -1% 1% 2%;
+  border:7px solid #f7ead2;
+  outline:3px solid #17100f;
+  box-shadow:10px 10px 0 #e52d32,15px 15px 0 #17100f;
+  transform:rotate(-1.5deg);
+  pointer-events:none;
+  z-index:2;
 }
-/* Give the portrait a clean comic-panel frame without changing its source image. */
 .hero-art img{
-  border:8px solid #f7ead2!important;
-  outline:3px solid #17100f!important;
-  box-shadow:7px 7px 0 #e52d32,12px 12px 0 #17100f!important;
+  position:relative;
+  z-index:1;
+  border:5px solid #f7ead2!important;
+  outline:2px solid #17100f!important;
+  box-shadow:0 0 0 4px #e52d32,7px 7px 0 #17100f!important;
   object-fit:cover!important;
 }
 @media(max-width:760px){
-  .hero-art .cover-lines{top:-9%!important;left:1%!important;max-width:48%!important}
-  .hero-art img{border-width:6px!important}
+  .hero-art::after{border-width:5px;box-shadow:7px 7px 0 #e52d32,11px 11px 0 #17100f}
+  .hero-art img{border-width:4px!important}
 }
 </style>
 
