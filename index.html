@@ -1901,6 +1901,108 @@ body::before,body::after{display:none!important}
 }
 </style>
 
+
+<style id="gta-world-redesign-v1">
+/* GTA-inspired experimental skin: presentation only; original sections, data and interactions remain intact. */
+:root{
+ --gta-pink:#ff2e83;--gta-cyan:#4de7f2;--gta-gold:#ffc247;--gta-ink:#090a12;
+ --gta-panel:rgba(9,10,18,.88);--gta-line:rgba(255,255,255,.16);
+}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{
+ color:#f8f4f1!important;
+ background:
+  radial-gradient(ellipse at 78% 7%,rgba(255,77,140,.30),transparent 35%),
+  radial-gradient(ellipse at 12% 18%,rgba(70,218,239,.18),transparent 34%),
+  linear-gradient(180deg,#21142e 0%,#11101d 38%,#080a12 100%)!important;
+ background-attachment:fixed!important;
+}
+body:before{
+ content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;opacity:.32;
+ background:
+  linear-gradient(180deg,transparent 0 57%,rgba(255,117,81,.12) 57.2%,transparent 57.5%),
+  repeating-linear-gradient(90deg,transparent 0 7.8%,rgba(255,255,255,.035) 8%,transparent 8.2%),
+  linear-gradient(180deg,transparent 0 70%,rgba(4,5,12,.85) 100%);
+}
+.nav,.tabbar{
+ background:rgba(7,8,15,.88)!important;border-bottom:1px solid rgba(255,46,131,.45)!important;
+ box-shadow:0 8px 30px rgba(0,0,0,.28)!important;backdrop-filter:blur(16px);
+}
+.logo{color:#fff!important;text-shadow:2px 2px 0 var(--gta-pink),-1px -1px 0 var(--gta-cyan);letter-spacing:.12em}
+.nav nav a,.tabbar a{color:#f7eef5!important;text-transform:uppercase;letter-spacing:.09em;font-size:.78rem}
+.nav nav a:hover,.tabbar a:hover{color:var(--gta-cyan)!important}
+.lang-switch{color:#fff!important}
+.btn,.nav .btn{
+ border:1px solid rgba(255,255,255,.34)!important;border-radius:4px!important;
+ background:linear-gradient(135deg,rgba(20,22,35,.96),rgba(45,22,49,.96))!important;
+ color:#fff!important;text-transform:uppercase;letter-spacing:.08em;font-weight:800;
+ box-shadow:4px 4px 0 rgba(0,0,0,.45)!important;transition:transform .2s,box-shadow .2s;
+}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--gta-pink)!important}
+.btn.red,.nav .btn.red{background:linear-gradient(120deg,#ff2e83,#b51f6c)!important;border-color:#ff9bc4!important;color:white!important}
+#app .hero{
+ position:relative;isolation:isolate;overflow:hidden;
+ border:1px solid rgba(255,255,255,.2);border-radius:8px;
+ background:linear-gradient(120deg,rgba(7,9,20,.93),rgba(36,17,43,.80) 55%,rgba(12,20,35,.86))!important;
+ box-shadow:0 22px 70px rgba(0,0,0,.45),inset 0 0 0 5px rgba(255,255,255,.025)!important;
+}
+#app .hero:before{
+ content:"VICE CITY  //  CREATIVE SAVE FILE";position:absolute;top:18px;right:22px;
+ color:var(--gta-cyan);font:800 10px/1.2 ui-monospace,monospace;letter-spacing:.2em;
+ text-shadow:0 0 12px rgba(77,231,242,.55);z-index:2;
+}
+#app .hero:after{
+ content:"";position:absolute;inset:auto 0 0;height:6px;
+ background:linear-gradient(90deg,var(--gta-cyan),var(--gta-pink),var(--gta-gold));z-index:2;
+}
+#app .hero h1{
+ color:#fff!important;text-transform:uppercase;font-weight:1000!important;letter-spacing:-.055em;
+ text-shadow:4px 4px 0 #17101f,7px 7px 0 rgba(255,46,131,.8),-2px -2px 0 rgba(77,231,242,.7);
+}
+#app .hero .rec,.slate,.bdg,.meta,.k,.dt{
+ border-color:rgba(77,231,242,.42)!important;color:var(--gta-cyan)!important;
+}
+#app .hero .roles{color:#f9d7e8!important}
+#app .sec{position:relative}
+#app .sec h2,#app h2{
+ color:#fff!important;text-transform:uppercase;letter-spacing:-.035em;
+ text-shadow:3px 3px 0 rgba(255,46,131,.55);
+}
+#app .slate{
+ display:inline-flex;align-items:center;gap:9px;
+ background:rgba(7,9,18,.82)!important;border:1px solid rgba(77,231,242,.38)!important;
+ padding:8px 12px!important;border-radius:3px!important;
+ font:800 10px/1.2 ui-monospace,monospace!important;letter-spacing:.18em!important;
+}
+#app .card,#app .case,#app .board,#app .mat,#app .cl,#app .director-feature,
+#app .director-collage,#app .shoot,#app .gal .ph{
+ background:linear-gradient(145deg,rgba(22,20,36,.96),rgba(9,12,22,.96))!important;
+ border:1px solid var(--gta-line)!important;border-radius:5px!important;
+ box-shadow:0 12px 28px rgba(0,0,0,.28)!important;
+}
+#app .card:hover,#app .case:hover,#app .cl:hover,#app .mat:hover{
+ border-color:var(--gta-pink)!important;box-shadow:0 0 0 1px var(--gta-pink),0 14px 34px rgba(0,0,0,.4)!important;
+}
+#app p,#app .bio,#app .draft,#app .sub,#app .meta{color:#e6dfe8}
+#app a:not(.btn){transition:color .2s}
+#app a:not(.btn):hover{color:var(--gta-cyan)!important}
+#app .contact{
+ background:linear-gradient(135deg,rgba(33,15,39,.96),rgba(8,12,23,.98))!important;
+ border-top:1px solid rgba(255,46,131,.45)!important;
+}
+#app .rows>*{border-color:rgba(255,255,255,.16)!important}
+footer{
+ background:#070810!important;color:#bcb3c6!important;
+ border-top:1px solid rgba(77,231,242,.3)!important;letter-spacing:.1em;
+}
+@media(max-width:700px){
+ #app .hero:before{top:12px;right:12px;font-size:8px}
+ #app .hero h1{text-shadow:2px 2px 0 #17101f,4px 4px 0 rgba(255,46,131,.8),-1px -1px 0 rgba(77,231,242,.7)}
+ .nav nav{background:rgba(7,8,15,.97)!important}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
+</style>
+
 </head>
 <body>
 <header class="nav">
