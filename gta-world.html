@@ -231,9 +231,6 @@ const radio=$("radio"),btn=$("music-btn");btn.addEventListener("click",async()=>
    const old=originalText.get(el);
    set(el,ar?(dict[old]||arText[old]||old):old);
   });
-  translateSimple(".brand em");
-  translateSimple(".brand");
-  translateSimple(".hero-phrase");
   translateSimple(".video .card-top span");
   translateSimple(".video .meta");
   translateSimple(".mission-body h4",{"THE CHALLENGE":"التحدي","THE IDEA":"الفكرة","EXECUTION":"التنفيذ","RESULTS":"النتائج"});
@@ -242,10 +239,24 @@ const radio=$("radio"),btn=$("music-btn");btn.addEventListener("click",async()=>
   translateSimple("#boards-list figcaption");
   translateSimple(".client-note");
   translateSimple(".contact-link");
-  translateSimple(".views div");
   translateSimple(".music button");
   translateSimple(".music small");
-  translateSimple("footer");
+
+  const translateTextNodes=(selector,mapper)=>document.querySelectorAll(selector).forEach(el=>{
+   [...el.childNodes].filter(n=>n.nodeType===3&&n.textContent.trim()).forEach(n=>{
+    if(!originalText.has(n))originalText.set(n,n.textContent);
+    const old=originalText.get(n).trim();
+    n.textContent=ar?mapper(old):originalText.get(n);
+   });
+  });
+  translateTextNodes(".brand",x=>x==="grand"?"جراند":x==="theft"?"ثفت":x==="auto"?"أوتو":x);
+  translateSimple(".brand em",{"Portfolio":"البورتفوليو"});
+  translateTextNodes(".hero-phrase",x=>x==="Half Music"?"نصفه موسيقى":x);
+  translateSimple(".hero-phrase span",{"Half Cinema":"نصفه سينما"});
+  translateTextNodes(".views div",x=>x==="10 Million +"?"أكتر من ١٠ مليون +":x);
+  translateSimple(".views small",{"Views":"مشاهدة"});
+  translateTextNodes("footer",x=>x==="GRAND THEFT AUTO: YOUSEF AHMED · LOS SANTOS TO CAIRO · ©"?"جراند ثفت أوتو: يوسف أحمد · من لوس سانتوس للقاهرة · ©":x);
+
   // Keep each client name exactly as supplied; translate only the descriptive action text.
   document.querySelectorAll(".client-work a").forEach(a=>{
    const small=a.querySelector("small");
