@@ -90,6 +90,18 @@ footer{padding:30px;text-align:center;background:#080510;border-top:3px solid va
 @media(max-width:850px){.gallery img{height:100%}}
 @media(max-width:520px){.gallery img{height:100%}}
 
+
+body.arabic{font-family:'Roboto Condensed',sans-serif}
+body.arabic .section,body.arabic .panel,body.arabic .card-body,body.arabic .mission,body.arabic .photo-group{direction:rtl;text-align:right}
+body.arabic .menu,body.arabic .mobile-nav{direction:rtl}
+body.arabic .menu a{flex-direction:row}
+body.arabic .cover-tag,body.arabic .hero-phrase{direction:rtl}
+body.arabic .ticker div{direction:rtl}
+body.arabic .client-head{direction:rtl}
+body.arabic .client-work a{border-left:0;border-right:4px solid var(--pink);text-align:right}
+body.arabic .contact-link{border-left:2px solid #fff9;border-right:5px solid var(--cyan);text-align:right}
+body.arabic .photo-group .gallery,body.arabic .board-images{direction:ltr}
+body.arabic .lead{margin-right:0;margin-left:auto}
 </style>
 </head>
 <body>
@@ -129,7 +141,82 @@ $("cases").innerHTML=(S.cases||[]).map((c,i)=>'<details class="mission"><summary
 const c=S.contact||{};$("contact-list").innerHTML=[["EMAIL","mailto:"+c.email,c.email],["WHATSAPP","https://wa.me/"+String(c.whatsapp||"").replace(/\D/g,""),c.whatsapp],["INSTAGRAM",c.instagram,"Instagram"],["LINKEDIN",c.linkedin,"LinkedIn"]].filter(x=>x[1]&&x[2]).map(x=>'<a class="contact-link" href="'+esc(x[1])+'" target="_blank" rel="noopener">'+x[0]+' · '+esc(x[2])+'</a>').join("");
 $("cv").href=S.cv||"assets/cv/Yousef-Ahmed-CV.pdf";$("ig").href=c.instagram||"#contact";$("li").href=c.linkedin||"#contact";$("year").textContent=new Date().getFullYear();
 const radio=$("radio"),btn=$("music-btn");btn.addEventListener("click",async()=>{if(radio.paused){try{await radio.play();btn.textContent="♫ SOUND OFF"}catch(e){btn.textContent="TAP TO START"}}else{radio.pause();btn.textContent="♫ SOUND ON"}});
- const translations={"Meet the player":"تعرف على صاحب البورتفوليو","The story so far":"حكايتي لحد دلوقتي","Player stats":"المهارات والخدمات","Mission select":"اختار المشروع","Allies & collaborators":"العملاء والشركاء","Case Study":"دراسة حالة","Visual evidence":"أرشيف الصور","Moodboard archive":"المودبورد","Start a new mission":"نبدأ مشروع جديد","Download CV":"تحميل السيرة الذاتية"};const langButton=$("lang-toggle");let currentLang="en";langButton.addEventListener("click",()=>{currentLang=currentLang==="en"?"ar":"en";document.documentElement.lang=currentLang;document.documentElement.dir=currentLang==="ar"?"rtl":"ltr";document.querySelectorAll("h2,.panel h3").forEach(el=>{if(!el.dataset.originalText)el.dataset.originalText=el.textContent.trim();const original=el.dataset.originalText;el.textContent=currentLang==="ar"?(translations[original]||original):original});langButton.textContent=currentLang==="ar"?"English":"عربي";});
+
+ const langButton=$("lang-toggle");let currentLang="en";
+ const arText={
+ "Home":"الرئيسية","Clients":"العملاء","My Work":"أعمالي","About Me":"عني","Download CV":"تحميل السيرة الذاتية",
+ "Create · Edit · Inspire":"ابتكر · صمّم · ألهم","SCROLL TO EXPLORE ↓":"انزل لاستكشاف الموقع ↓",
+ "VICE CITY CREATIVE FILES":"ملفات الإبداع","CONTENT CREATOR":"صانع محتوى","REEL DIRECTOR":"مخرج ريلز","STORYTELLER":"راوي قصص",
+ "PLAYER PROFILE · LEVEL 01":"الملف الشخصي · المستوى 01","Meet the player":"تعرف على صاحب البورتفوليو",
+ "Every great story starts with a point of view. Get to know the mind behind the missions.":"كل حكاية عظيمة بتبدأ بوجهة نظر. اتعرف على العقل اللي ورا كل فكرة.",
+ "The story so far":"حكايتي لحد دلوقتي","Player stats":"المهارات والخدمات",
+ "CHARACTER SELECT · LEVEL 03":"اختار شخصياتك · المستوى 03","Allies & collaborators":"العملاء والشركاء",
+ "The brands and teams that have been part of the journey.":"العلامات التجارية والفرق اللي كانوا جزء من الرحلة.",
+ "MISSIONS · LEVEL 02":"المهمات · المستوى 02","Mission select":"اختار مشروعك",
+ "A selection of films, reels and visual stories from the creative archive.":"مجموعة من الفيديوهات والريلز والحكايات البصرية من أرشيف شغلي.",
+ "MISSION BRIEFING · LEVEL 04":"تفاصيل المهمة · المستوى 04","Case Study":"دراسة حالة",
+ "The thinking, research and creative decisions behind selected campaigns.":"الفكرة والبحث والقرارات الإبداعية وراء حملات مختارة.",
+ "PHOTO ARCHIVE · LEVEL 06":"أرشيف الصور · المستوى 06","Visual evidence":"أرشيف الصور",
+ "Frames, places and details collected along the way.":"لقطات وأماكن وتفاصيل جمعتها خلال رحلتي.",
+ "VISUAL INTEL · LEVEL 07":"مرجع بصري · المستوى 07","Moodboard archive":"أرشيف المودبورد",
+ "References, colors and visual directions used to shape selected projects.":"مراجع وألوان واتجاهات بصرية ساهمت في تشكيل بعض مشاريعي.",
+ "FINAL DESTINATION · LEVEL 08":"المحطة الأخيرة · المستوى 08","Start a new mission":"نبدأ مشروع جديد",
+ "Have a project in mind? Let's make something people remember.":"عندك مشروع في بالك؟ يلا نعمل حاجة الناس تفتكرها.",
+ "10 Million +":"أكتر من ١٠ مليون","Views":"مشاهدة","PORTFOLIO RADIO":"راديو البورتفوليو","♫ SOUND ON":"♫ شغّل الصوت","♫ SOUND OFF":"♫ اقفل الصوت",
+ "CONTENT CREATOR":"صانع محتوى","Social Media Specialist":"أخصائي سوشيال ميديا","Script Writer":"كاتب سيناريو","Reel Creator":"صانع ريلز",
+ "Content Calendars":"خطط المحتوى","Scriptwriting":"كتابة السيناريو","Copywriting":"كتابة المحتوى الإعلاني","Content Strategy":"استراتيجية المحتوى","Competitor Research":"تحليل المنافسين","SWOT Analysis":"تحليل SWOT","Creative Concepts":"أفكار إبداعية","Photoshoot References":"مراجع جلسات التصوير","Mobile Video Production":"تصوير فيديو بالموبايل","Photography":"التصوير الفوتوغرافي",
+ "Food & Beverage":"الأغذية والمشروبات","Nut Roasters":"تحميص المكسرات","Architectural Photography":"تصوير معماري","CREATIVE WORK":"عمل إبداعي","ARCHIVE":"الأرشيف","THE CHALLENGE":"التحدي","THE IDEA":"الفكرة","EXECUTION":"التنفيذ","RESULTS":"النتائج",
+ "Strategy":"استراتيجية","Content Plan":"خطة محتوى","Script":"سيناريو","Video":"فيديو","WORK":"أعمال","Open project":"افتح المشروع","CLIENT · COLLABORATOR":"عميل · شريك",
+ "EMAIL":"البريد الإلكتروني","WHATSAPP":"واتساب","INSTAGRAM":"إنستجرام","LINKEDIN":"لينكدإن",
+ "GRAND THEFT AUTO: YOUSEF AHMED · LOS SANTOS TO CAIRO · ©":"جراند ثفت أوتو: يوسف أحمد · من لوس سانتوس للقاهرة · ©",
+ "PLAYER":"الملف الشخصي","ALLIES":"العملاء","MISSIONS":"المشاريع","CONTACT":"تواصل"
+ };
+ const projectTitles=["مخبز بالمي","بذور اليقطين","تغطية فروع المولد","القاهرة القديمة","مخبز بالمي"];
+ const projectDescs=[
+ "ريل سينمائي لعملية تحضير الكرواسون في بالمي، مع التركيز على الحرفية والتفاصيل وإضاءة وردية تعكس هوية العلامة التجارية.",
+ "عرض خطوات تحضير بذور اليقطين من البداية للنهاية.",
+ "تغطية بصرية لفرع بالمي خلال احتفالات المولد، مع إبراز التغليف والزينة وأجواء الفرع.",
+ "ريل سينمائي يستكشف تفاصيل وسحر القاهرة القديمة وعمارتها وملمسها وطابعها الثقافي.",
+ "فيديو بصري لتحضير كيك رافايللو من بالمي، يركز على التفاصيل والقوام والمكونات."
+ ];
+ const caseAr=[
+ ["تحدي العلامة التجارية: ترسيخ مكانة بالمي كعلامة تصنع حلوى المولد بنفسها، وليس مجرد بائع، وسط منافسة قوية من علامات عريقة.\n\nالارتباط العاطفي: تحويل حلوى المولد من منتج موسمي إلى تجربة ثقافية وإنسانية أصيلة.",
+ "رؤية الجمهور: المولد عند المصريين مش مجرد شراء حلوى؛ هو ذكريات الطفولة وزينة الشوارع والعروسة والحصان الخشب ولمّة العيلة.\n\nالفكرة الكبرى: وراء كل قطعة حلوى مولد حكاية.\n\nاسم الحملة: حواديت المولد.\n\nالهوية البصرية: اللون الأخضر المستوحى من قبة المسجد النبوي، للتعبير عن الهدوء والتراث.",
+ "التسويق والمبيعات: إنتاج ريلز وفيديوهات لايف ستايل وصور احترافية للمنتجات، مع استهداف الشركات بعروض الهدايا وإعادة التواصل مع العملاء السابقين.\n\nاستراتيجية المحتوى: سلسلة من 5 حلقات يقدمها حكواتي عن تاريخ حلوى المولد والعروسة والحصان والأراجوز وشوارع المولد وتطور العلبة.\n\nالتغليف والتصميم: خطوط عادية وفاخرة بتصميمات مستوحاة من الفلكلور المصري.\n\nالفعاليات: تنظيم تجربة احتفالية تضم التنورة والعرائس وألعاب المولد.",
+ "نفاد الكمية قبل المولد: تم بيع المخزون بالكامل والوصول إلى 100% من الطاقة البيعية قبل يوم المولد.\n\nتعزيز مكانة العلامة: ترسيخ بالمي كاختيار يجمع بين الطابع العصري والتراثي.\n\nنمو قنوات البيع: أداء قوي في مبيعات الأفراد وطلبات الشركات وتوسيع قاعدة العملاء."
+ ],
+ ["معالجة مشكلات شائعة في المطاعم مثل العروض المضللة وعدم ثبات الجودة وتأخر التوصيل وضعف خدمة العملاء وصغر الكميات مقارنة بالسعر. كما استهدفنا تحسين تراجع الوصول والمشاهدات والتميز وسط منافسين كبار.",
+ "بناء استراتيجية تسويق متكاملة بهوية مميزة ونبرة ودودة ومرحة تجعل العلامة قريبة من الجمهور. استهداف شرائح واضحة مثل الطلاب والعائلات والشباب، مع أهداف تشمل زيادة المبيعات والتعريف بالأصناف الجديدة وبناء مجتمع متفاعل.",
+ "تحديد نبرة صوت ودودة ومرحة، وتحليل الجمهور الأساسي من 20 إلى 50 سنة. إعداد شخصيات العملاء وتحليل مواقعهم وسلوكهم واهتماماتهم وتفضيلاتهم، ثم وضع استراتيجية لشهر ديسمبر 2024 تشمل تحليل أداء السوشيال ميديا ومقارنة المنافسين.",
+ ""]
+ ];
+ const shootNames={"7ba kamla":"حبة كاملة","Old Cairo":"القاهرة القديمة","Ya 7alawet el shar2y":"يا حلاوة الشرقي","mango":"مانجو"};
+ const captionAr={"7ba kamla":"حبة كاملة","cookies 7ba kamla":"كوكيز حبة كاملة","mnen 7ba kamla":"منين حبة كاملة","The Mosque-Madrasa of Sultan Hasan":"مسجد ومدرسة السلطان حسن","Passage to Light":"ممر إلى النور","Play of Natural Light":"لعب الضوء الطبيعي","Spiritual Serenity":"سكينة وروحانية","Framed Heritage":"تراث داخل إطار","Citadel Horizons":"آفاق القلعة","Echoes of Shadows":"صدى الظلال","Ya 7alawet el shar2y":"يا حلاوة الشرقي","details":"تفاصيل","3’waysh ":"عويشة"};
+ const originalText=new Map();
+ function translatePage(ar){
+  const set=(el,value)=>{if(!el)return;if(!originalText.has(el))originalText.set(el,el.textContent);el.textContent=value};
+  document.querySelectorAll(".menu a").forEach((el,i)=>set(el,ar?["⌂ الرئيسية","♟ العملاء","▣ أعمالي","★ عني","⇩ تحميل السيرة الذاتية"][i]:["⌂Home","♟Clients","▣My Work","★About Me","⇩Download CV"][i]));
+  document.querySelectorAll(".mobile-nav a").forEach((el,i)=>set(el,ar?["الملف الشخصي","العملاء","المشاريع","تواصل"][i]:["PLAYER","ALLIES","MISSIONS","CONTACT"][i]));
+  document.querySelectorAll(".cover-tag,.scroll,.ticker span,.eyebrow,h2,.lead,.panel h3,.card-top,.contact-link,.views small,.music small").forEach(el=>{if(!originalText.has(el))originalText.set(el,el.textContent);const old=originalText.get(el);set(el,ar?(arText[old]||old):old)});
+  if(ar){
+   set($("bio"),"وأنا صغير كنت دايمًا بتساءل: إزاي مشهد من فيلم يفضل في ذاكرتي سنين؟ أو لحن إعلان يفضل يرن في ودني؟\nبعدها فهمت إن أي حاجة بتلمس مشاعرنا بتفضل جوانا.\nالموضوع مش دايمًا معلومات؛ الموضوع إحساس. جملة قصيرة، مشهد مضحك، أو صوت في الخلفية ممكن يخلّي حد يضحك أو يفكر أو يغيّر رأيه أو حتى يقرر يشتري.\nومن هنا بدأت رحلتي. أنا مش بكتب بوستات أو سيناريوهات وبس؛ أنا بصنع لحظات بتحسها ومبتنساهاش.");
+   document.querySelectorAll("#roles span").forEach(el=>{const x=originalText.get(el)||el.textContent;set(el,arText[x]||x)});
+   document.querySelectorAll("#services span").forEach(el=>{const x=originalText.get(el)||el.textContent;set(el,arText[x]||x)});
+   document.querySelectorAll("#projects .video").forEach((el,i)=>{const h=el.querySelector("h3"),p=el.querySelector(".card-body p");set(h,projectTitles[i]||h.textContent);set(p,projectDescs[i]||p.textContent);const meta=el.querySelector(".meta");set(meta,arText[originalText.get(meta)]||"عمل إبداعي")});
+   document.querySelectorAll("#cases .mission").forEach((el,i)=>{const summary=el.querySelector("summary");set(summary,(i===0?"بالمي":"روستو")+" · "+(i===0?"حواديت المولد":"استراتيجية 2025"));el.querySelectorAll(".mission-body p").forEach((p,j)=>set(p,caseAr[i]?.[j]??p.textContent))});
+   document.querySelectorAll(".photo-group h3").forEach(el=>{const x=originalText.get(el)||el.textContent;set(el,shootNames[x]||x)});
+   document.querySelectorAll(".gallery figcaption").forEach(el=>{const x=originalText.get(el)||el.textContent;set(el,captionAr[x]||x)});
+   document.querySelectorAll("#boards-list h3").forEach(el=>set(el,"بالمي · ريل الكرواسون"));
+   document.querySelectorAll("#boards-list .card-body>p").forEach(el=>set(el,"بالمي"));
+   document.querySelectorAll(".client-work a small").forEach(el=>{const x=originalText.get(el)||el.textContent;set(el,arText[x]||"أعمال")});
+  }else{
+   for(const [el,val] of originalText)if(el.isConnected)el.textContent=val;
+  }
+  $("lang-toggle").textContent=ar?"English":"عربي";
+  document.documentElement.lang=ar?"ar":"en";document.documentElement.dir=ar?"rtl":"ltr";
+  document.body.classList.toggle("arabic",ar);
+ }
+ langButton.addEventListener("click",()=>{currentLang=currentLang==="en"?"ar":"en";translatePage(currentLang==="ar")});
 const sections=[...document.querySelectorAll("main .section")];const nav=[...document.querySelectorAll(".menu a")];const obs=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){nav.forEach(a=>a.classList.toggle("active",a.getAttribute("href")==="#"+e.target.id))}}),{threshold:.35});sections.forEach(s=>obs.observe(s));
 })();
 </script>
