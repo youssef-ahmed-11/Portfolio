@@ -1842,6 +1842,29 @@ body::before,body::after{display:none!important}
 }
 </style>
 
+
+<style id="hero-comic-frame-adjustment">
+/* Keep the POW burst in its current position; lift the creator label off the portrait. */
+.hero-art .cover-lines{
+  top:-7%!important;
+  left:2%!important;
+  max-width:min(44%,260px)!important;
+  z-index:5!important;
+  transform:rotate(-2deg)!important;
+}
+/* Give the portrait a clean comic-panel frame without changing its source image. */
+.hero-art img{
+  border:8px solid #f7ead2!important;
+  outline:3px solid #17100f!important;
+  box-shadow:7px 7px 0 #e52d32,12px 12px 0 #17100f!important;
+  object-fit:cover!important;
+}
+@media(max-width:760px){
+  .hero-art .cover-lines{top:-9%!important;left:1%!important;max-width:48%!important}
+  .hero-art img{border-width:6px!important}
+}
+</style>
+
 </head>
 <body>
 <header class="nav">
