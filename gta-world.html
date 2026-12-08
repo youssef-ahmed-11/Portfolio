@@ -102,6 +102,25 @@ body.arabic .client-work a{border-left:0;border-right:4px solid var(--pink);text
 body.arabic .contact-link{border-left:2px solid #fff9;border-right:5px solid var(--cyan);text-align:right}
 body.arabic .photo-group .gallery,body.arabic .board-images{direction:ltr}
 body.arabic .lead{margin-right:0;margin-left:auto}
+
+/* Keep every personally shot photo fully visible inside its frame */
+#photos .gallery figure{
+  display:flex;
+  flex-direction:column;
+  aspect-ratio:4/3;
+  min-width:0;
+  overflow:hidden;
+}
+#photos .gallery figure img{
+  display:block;
+  flex:1 1 auto;
+  width:100%;
+  height:100%;
+  min-height:0;
+  object-fit:contain !important;
+  object-position:center;
+  background:#090611;
+}
 </style>
 </head>
 <body>
