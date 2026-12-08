@@ -77,6 +77,19 @@ footer{padding:30px;text-align:center;background:#080510;border-top:3px solid va
 @media(max-width:520px){.cover{min-height:760px}.brand{font-size:34px}.brand em{font-size:30px;margin-left:17px}.cover-tag{max-width:45%;text-align:right}.menu{top:34%;width:36%}.hero-person{left:24%;width:54%;height:67%}.hero-phrase{top:49%;right:0;width:38%;font-size:clamp(25px,7.5vw,38px)}.views{font-size:15px}.views small{font-size:10px}.cover-social{bottom:14%}.grid,.video-grid{grid-template-columns:1fr}.client-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.gallery{grid-template-columns:repeat(2,minmax(0,1fr))}.gallery img{height:145px}.mission-body,.contact-grid{grid-template-columns:1fr}.section{padding:60px 18px}.lead{font-size:16px}}
 .client-card{min-width:0;background:linear-gradient(145deg,#3a1a50,#10091d);border:2px solid #fff9;box-shadow:6px 6px #07040c;padding:16px;display:flex;flex-direction:column;gap:14px}.client-head{display:flex;align-items:center;gap:12px;min-height:76px}.client-head img{width:82px;height:64px;object-fit:contain;background:#fff;border-radius:3px;padding:5px}.client-head strong{font:25px/1.05 "Bangers",Impact,sans-serif;color:#fff}.client-mark{width:64px;height:64px;display:grid;place-items:center;background:#090611;color:var(--gold);font-size:30px}.client-work{display:grid;gap:8px}.client-work a{display:block;text-decoration:none;padding:10px;background:#090611;border-left:4px solid var(--pink);font-weight:800;font-size:14px}.client-work a:hover{border-color:var(--cyan);color:var(--gold)}.client-work small{display:block;color:var(--cyan);font-size:9px;letter-spacing:.15em;margin-bottom:4px}.client-note{font-size:10px;color:var(--muted);letter-spacing:.15em}.board-images{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:12px}.board-images figure{margin:0;background:#090611;border:1px solid #ffffff50}.board-images img{width:100%;height:170px;object-fit:cover}.board-images figcaption{padding:7px;color:var(--gold);font-size:11px}.board-card .card-body>p{margin-bottom:8px}
 .photo-group{margin:26px 0 42px;text-align:left;direction:ltr}.photo-group h3{font:clamp(25px,4vw,38px) "Bangers",Impact,sans-serif;color:var(--gold);margin:0 0 14px;text-transform:uppercase}.photo-group .gallery{margin-top:12px}.lang-toggle{margin-top:10px;padding:9px 12px;background:var(--gold);color:#160b20;border:2px solid #fff;font-weight:900;cursor:pointer}
+
+/* Image sizing pass: consistent frames without stretching or unwanted cropping */
+.gallery figure{aspect-ratio:4/3;display:grid;grid-template-rows:minmax(0,1fr) auto;min-width:0;overflow:hidden}
+.gallery img{width:100%;height:100%;min-height:0;object-fit:contain;object-position:center;background:#090611}
+.board-images figure{aspect-ratio:4/3;display:grid;grid-template-rows:minmax(0,1fr) auto;min-width:0;overflow:hidden}
+.board-images img{width:100%;height:100%;min-height:0;object-fit:contain;object-position:center;background:#090611}
+.profile-pic{min-width:0}
+.profile-pic img{width:100%;height:100%;max-height:480px;object-fit:contain;object-position:center bottom}
+.client-head img,.client img{flex:0 0 auto;object-fit:contain;object-position:center}
+.video iframe{display:block;width:100%;aspect-ratio:16/9;height:auto}
+@media(max-width:850px){.gallery img{height:100%}}
+@media(max-width:520px){.gallery img{height:100%}}
+
 </style>
 </head>
 <body>
