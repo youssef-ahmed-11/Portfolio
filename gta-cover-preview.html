@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Grand Theft Auto — Yousef Ahmed Portfolio</title>
+<meta name="theme-color" content="#130b22">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bangers&family=Roboto+Condensed:wght@500;700;800;900&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth;background:#10091b}body{margin:0;background:#10091b;color:#fff;font-family:'Roboto Condensed',Arial,sans-serif}
+.cover{position:relative;width:100%;min-height:100svh;display:grid;place-items:center;background:#1b1030;overflow:hidden}
+.art{display:block;width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+.missing{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:28px;background:radial-gradient(ellipse at 50% 30%,#fa865b,#a93c79 42%,#211035 82%);color:white}
+.missing strong{display:block;font:clamp(42px,8vw,100px)/.9 Bangers,sans-serif;text-shadow:5px 5px #111,9px 9px #f22b8a}
+.missing span{display:block;max-width:580px;margin:22px auto 0;font-size:18px;font-weight:700}
+.hot{position:absolute;display:block;z-index:3;border:0;background:transparent;border-radius:5px;cursor:pointer}
+.hot:focus-visible{outline:3px solid #fff;outline-offset:2px;background:#ff2d9180}
+.hot.home{left:1.4%;top:39.8%;width:14.5%;height:7.2%}
+.hot.work{left:1.4%;top:47.2%;width:14.5%;height:6.5%}
+.hot.clients{left:1.4%;top:54%;width:14.5%;height:6.5%}
+.hot.about{left:1.4%;top:60.7%;width:14.5%;height:6.5%}
+.hot.cv{left:1.4%;top:67.3%;width:14.5%;height:6.5%}
+.hot.social{left:1.4%;top:75.4%;width:14.5%;height:7.2%}
+.hot.sound{right:0;bottom:0;width:24%;height:12%}
+.cover-note{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);z-index:4;color:#fff;background:#090611d9;border:1px solid #fff8;padding:7px 13px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;white-space:nowrap}
+.next{padding:70px max(20px,5vw);background:linear-gradient(140deg,#10091b,#29123e);border-top:4px solid #ff2d91}
+.kicker{color:#50e7ed;letter-spacing:.2em;font-weight:900;font-size:12px}
+h1{font:clamp(52px,8vw,100px)/.9 Bangers,sans-serif;margin:12px 0 30px;text-shadow:4px 4px #080610,8px 8px #ff2d91}
+.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.tile{display:block;text-decoration:none;color:#fff;padding:24px;background:linear-gradient(145deg,#32194b,#100b1d);border:2px solid #fff;box-shadow:5px 5px 0 #080610;min-height:140px}
+.tile b{display:block;font:34px/.95 Bangers,sans-serif;color:#ffd52f;margin-bottom:10px}
+.tile span{font-weight:700;color:#fff}
+@media(max-width:700px){
+ .cover{min-height:0;aspect-ratio:16/9}
+ .art{object-fit:contain;background:#1b1030}
+ .hot.home{left:1.4%;top:39.8%;width:14.5%;height:7.2%}
+ .cover-note{font-size:9px;bottom:5px;padding:4px 8px}
+ .next{padding:48px 18px}
+ .tiles{grid-template-columns:1fr}
+ .tile{min-height:100px;padding:18px}
+}
+</style>
+</head>
+<body>
+<main>
+<section class="cover" aria-label="GTA-inspired portfolio cover">
+<img class="art" src="assets/gta-cover-reference.jpg" alt="Grand Theft Auto inspired illustrated portfolio cover" onerror="this.style.display='none';document.querySelector('.missing').hidden=false">
+<div class="missing" hidden><div><strong>VICE CITY<br>PORTFOLIO</strong><span>الصورة المرجعية هتظهر هنا كخلفية كاملة بمجرد إضافة ملفها إلى assets/gta-cover-reference.jpg</span></div></div>
+<a class="hot home" href="index.html#top" aria-label="Home"></a>
+<a class="hot work" href="index.html#work" aria-label="My Work"></a>
+<a class="hot clients" href="index.html#clients" aria-label="Clients"></a>
+<a class="hot about" href="index.html#about" aria-label="About Me"></a>
+<a class="hot cv" href="index.html#about" aria-label="Download CV"></a>
+<a class="hot social" href="index.html#contact" aria-label="Social links"></a>
+<a class="hot sound" href="index.html#neon-sound-player" aria-label="Portfolio soundtrack"></a>
+<div class="cover-note">Interactive portfolio cover · Tap the menu items</div>
+</section>
+<section class="next">
+<div class="kicker">LOS SANTOS · PLAYER SELECT</div>
+<h1>CHOOSE YOUR MISSION</h1>
+<div class="tiles">
+<a class="tile" href="index.html#work"><b>01 / MY WORK</b><span>Explore projects, reels and campaigns</span></a>
+<a class="tile" href="index.html#clients"><b>02 / CLIENTS</b><span>Brands and people I've worked with</span></a>
+<a class="tile" href="index.html#about"><b>03 / PLAYER PROFILE</b><span>About, skills and CV</span></a>
+</div>
+</section>
+</main>
+</body>
+</html>
