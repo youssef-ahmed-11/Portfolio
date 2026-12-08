@@ -3215,5 +3215,57 @@ document.documentElement.style.setProperty('--gta-ui','1');
 })();
 </script>
 
+
+<style id="vice-city-mobile-fix-v6">
+:root{--gta-night:#090713!important;--gta-panel:#100d20!important;--gta-purple:#30134a!important;--gta-pink:#ff2d91!important;--gta-orange:#ff713f!important;--gta-gold:#ffd52f!important;--gta-cyan:#4ce5ed!important;--gta-blue:#477bff!important;--gta-white:#fff!important;--ink:#090713!important;--red:#ff2d91!important;--gold:#ffd52f!important;--mute:#d8c8ed!important;--line:#ffffff55!important}
+.gta-slogan{display:none!important}
+#app .hero .cred{display:inline-block!important;width:max-content!important;max-width:100%!important;padding:0!important;margin:0 0 12px!important;background:transparent!important;border:0!important;border-radius:0!important;box-shadow:none!important;color:var(--gta-gold)!important;font:italic 700 clamp(17px,2.3vw,27px)/1.2 'Permanent Marker',cursive!important;text-shadow:2px 3px 0 #090713!important;transform:rotate(-2deg)!important}
+#app .hero .roles{display:block!important;max-width:680px!important;padding:12px 14px!important;margin:10px 0 22px!important;background:linear-gradient(100deg,#26103d,#101021)!important;border:2px solid #fff!important;border-left:7px solid var(--gta-cyan)!important;box-shadow:5px 5px 0 var(--gta-pink)!important;color:#fff!important;font:800 clamp(13px,1.5vw,17px)/1.55 'Roboto Condensed',sans-serif!important;letter-spacing:.075em!important;text-shadow:0 2px 3px #000!important}
+#app .hero .rec{display:inline-flex!important;align-items:center!important;gap:8px!important;width:max-content!important;max-width:100%!important;padding:8px 12px!important;background:#130d23!important;border:2px solid var(--gta-cyan)!important;box-shadow:4px 4px 0 var(--gta-pink)!important;color:var(--gta-cyan)!important;font:800 12px 'Roboto Condensed',sans-serif!important;letter-spacing:.15em!important}
+#app .hero .rec i{background:var(--gta-gold)!important}
+#app .hero h1{color:#fff!important;text-shadow:4px 4px 0 #080611,8px 8px 0 var(--gta-pink)!important}
+#app .hero h1 .last-name{color:var(--gta-gold)!important}
+#app .hero .cta{display:flex!important;flex-direction:row!important;flex-wrap:wrap!important;align-items:center!important;gap:12px!important}
+#app .btn.red{background:var(--gta-pink)!important;color:#fff!important}
+#app .btn:not(.red){background:#100c1d!important;color:#fff!important;border-color:var(--gta-cyan)!important}
+#app .sec .slate{background:var(--gta-pink)!important;color:#fff!important}
+#app .sec:nth-of-type(odd) .slate{background:var(--gta-cyan)!important;color:#090713!important}
+#app .sec:nth-of-type(3n) .slate{background:var(--gta-orange)!important;color:#090713!important}
+#app .sec:nth-of-type(4n) .slate{background:var(--gta-blue)!important;color:#fff!important}
+#app .sec .card,#app .sec .case,#app .sec .cl,#app .sec .board,#app .sec .shoot,#app .sec .doc,#app .sec .mat{background:linear-gradient(145deg,#2b1744,#100c1e)!important;border-color:#fff!important;color:#fff!important}
+#app .sec .card:nth-child(4n+1),#app .sec .case:nth-child(4n+1){border-top:5px solid var(--gta-pink)!important}
+#app .sec .card:nth-child(4n+2),#app .sec .case:nth-child(4n+2){border-top:5px solid var(--gta-cyan)!important}
+#app .sec .card:nth-child(4n+3),#app .sec .case:nth-child(4n+3){border-top:5px solid var(--gta-gold)!important}
+#app .sec .card:nth-child(4n+4),#app .sec .case:nth-child(4n+4){border-top:5px solid var(--gta-orange)!important}
+#app .sec a{color:var(--gta-gold)!important}
+#app .sec .meta,#app .sec .gt,#app .sec .doc .k,#app .sec .mat small{color:var(--gta-cyan)!important}
+#app .hero-art,#app .hero-props{display:none!important}
+@media(max-width:760px){
+ .nav{height:60px!important;background:rgba(13,7,24,.98)!important;border-bottom:2px solid var(--gta-pink)!important}
+ .logo{font:400 27px/.9 'Bangers',Impact,sans-serif!important;text-shadow:2px 2px 0 #090713,4px 4px 0 var(--gta-pink)!important}
+ #app{padding-top:60px!important}
+ #app .hero{display:flex!important;flex-direction:column!important;align-items:flex-start!important;justify-content:center!important;gap:0!important;min-height:calc(100svh - 60px)!important;padding:38px 17px 30px!important;background:linear-gradient(145deg,rgba(15,8,27,.94),rgba(47,17,64,.88))!important}
+ #app .hero:before{top:12px!important;left:17px!important;font-size:9px!important;letter-spacing:.16em!important}
+ #app .hero .rec{margin:6px 0 16px!important;font-size:10px!important;padding:7px 9px!important}
+ #app .hero h1{font:400 clamp(57px,15vw,84px)/.78 'Bangers',Impact,sans-serif!important;margin:8px 0 18px!important;letter-spacing:.03em!important}
+ #app .hero .cred{font-size:18px!important;margin:0 0 10px!important}
+ #app .hero .roles{width:100%!important;font-size:13px!important;line-height:1.5!important;margin:8px 0 18px!important;padding:10px!important}
+ #app .hero .cta{width:100%!important;flex-direction:row!important;flex-wrap:wrap!important;gap:9px!important}
+ #app .hero .cta .btn{flex:1 1 135px!important;min-height:44px!important;font-size:14px!important;padding:8px 9px!important}
+ #app .hero-art{display:none!important}
+ .gta-slogan{display:none!important}
+ #app .mq{background:#0b0815!important;border-block:2px solid var(--gta-pink)!important}
+ #app .mq-t{font:22px 'Bangers',Impact,sans-serif!important;color:var(--gta-gold)!important}
+ #app .sec{background:linear-gradient(150deg,#100b1d,#26123b)!important}
+ #app .sec h2{font-size:clamp(44px,12vw,64px)!important;line-height:.9!important}
+ #app .sec .sub{font-size:17px!important;line-height:1.35!important}
+ .tabbar{background:#090713f7!important;border:2px solid #fff!important;box-shadow:0 0 0 3px var(--gta-pink),4px 4px 0 #000!important}
+ .tabbar a{font-size:15px!important}
+}
+</style>
+<script id="vice-city-mobile-fix-v6-js">
+(()=>{document.querySelectorAll('.gta-slogan').forEach(n=>n.remove());})();
+</script>
+
 </body>
 </html>
