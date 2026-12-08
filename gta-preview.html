@@ -2665,5 +2665,166 @@ footer{color:#fff4df!important;border-top:4px solid #fff4df!important}
 }
 </style>
 
+
+<style id="gta-world-redesign-v2">
+/* Strong Vice City / GTA-inspired art direction for the preview build only. */
+:root{
+ --gta-night:#100d20;--gta-purple:#31194d;--gta-pink:#ff3d91;
+ --gta-orange:#ff9a55;--gta-teal:#42e8e0;--gta-yellow:#ffe08a;
+ --gta-white:#fff5f4;--gta-muted:#d3bfd2;
+}
+html{background:#100d20!important;scroll-padding-top:84px}
+body{
+ color:var(--gta-white)!important;
+ background:
+  radial-gradient(ellipse 75% 42% at 82% 4%,rgba(255,72,142,.42),transparent 70%),
+  radial-gradient(ellipse 65% 38% at 8% 15%,rgba(255,151,84,.25),transparent 72%),
+  linear-gradient(180deg,#42234e 0%,#251936 27%,#151126 54%,#090b18 100%)!important;
+ background-attachment:fixed!important;
+}
+body:before{
+ content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.42;
+ background:
+  linear-gradient(180deg,transparent 0 58%,rgba(255,146,94,.12) 58.2%,transparent 58.5%),
+  repeating-linear-gradient(90deg,transparent 0 9.7%,rgba(255,255,255,.035) 9.8% 10%,transparent 10.1% 20%),
+  linear-gradient(180deg,transparent 0 70%,#080a16 100%);
+}
+body>*{position:relative;z-index:1}
+.nav,.tabbar{
+ background:rgba(12,9,24,.94)!important;border-color:rgba(255,61,145,.6)!important;
+ box-shadow:0 8px 32px rgba(0,0,0,.35)!important;backdrop-filter:blur(18px)!important;
+}
+.logo{
+ color:#fff!important;font-family:'Bebas Neue',Impact,sans-serif!important;
+ font-size:25px!important;letter-spacing:.13em!important;
+ text-shadow:3px 3px 0 #ff3d91,-2px -1px 0 #42e8e0!important;
+}
+.nav nav a,.tabbar a{
+ color:#fceaf6!important;font-weight:700!important;letter-spacing:.13em!important;
+}
+.nav nav a:hover,.tabbar a:hover{color:var(--gta-teal)!important}
+.lang-switch{color:#fff!important}
+.lang-switch button{color:#fff!important}
+.btn,.nav .btn{
+ border:1px solid rgba(255,255,255,.6)!important;border-radius:3px!important;
+ color:#fff!important;background:linear-gradient(135deg,#322047,#17152a)!important;
+ box-shadow:4px 4px 0 #090914!important;font-weight:800!important;
+}
+.btn.red,.nav .btn.red{
+ background:linear-gradient(110deg,#ff3d91,#ff744f)!important;
+ border-color:#ffb4cf!important;box-shadow:4px 4px 0 #24112f!important;
+}
+#app .hero{
+ position:relative!important;isolation:isolate!important;overflow:hidden!important;
+ min-height:min(820px,calc(100svh - 72px))!important;
+ padding:clamp(34px,6vw,78px)!important;
+ border:1px solid rgba(255,255,255,.25)!important;border-radius:3px!important;
+ background:
+  radial-gradient(circle at 76% 24%,rgba(255,178,116,.95) 0 7%,rgba(255,119,130,.42) 17%,transparent 34%),
+  linear-gradient(180deg,rgba(255,130,120,.10),transparent 45%),
+  linear-gradient(145deg,#321b48 0%,#20152f 48%,#101326 100%)!important;
+ box-shadow:0 24px 80px rgba(0,0,0,.45),inset 0 0 0 5px rgba(255,255,255,.035)!important;
+}
+#app .hero:before{
+ content:"GRAND THEFT AUTO  /  CREATIVE CITY";position:absolute!important;
+ top:20px!important;right:22px!important;left:auto!important;
+ color:#fff!important;font:900 10px/1.3 'Space Mono',monospace!important;
+ letter-spacing:.2em!important;text-shadow:0 2px 12px #ff3d91!important;z-index:9!important;
+}
+#app .hero:after{
+ content:"";position:absolute;left:0;right:0;bottom:0;height:7px;z-index:8;
+ background:linear-gradient(90deg,#42e8e0 0%,#ff3d91 48%,#ff9a55 100%)!important;
+}
+#app .hero h1{
+ color:#fff!important;font-family:'Bebas Neue',Impact,sans-serif!important;
+ font-size:clamp(76px,15vw,190px)!important;line-height:.78!important;
+ letter-spacing:-.035em!important;text-transform:uppercase!important;
+ text-shadow:4px 5px 0 #291638,8px 9px 0 #ff3d91,-2px -2px 0 #42e8e0!important;
+}
+#app .hero .cred{color:#ffe08a!important;text-shadow:0 2px 16px rgba(255,154,85,.35)}
+#app .hero .roles{color:#fff!important;text-shadow:0 2px 10px #100d20}
+#app .hero .rec,#app .slate,#app .meta,#app .bdg,#app .k,#app .dt{
+ color:#55f2e8!important;border-color:rgba(66,232,224,.55)!important;
+}
+#app .hero-art{
+ border:5px solid #fff0df!important;border-radius:2px!important;
+ box-shadow:10px 10px 0 #ff3d91,17px 17px 0 #120e20!important;
+ background:linear-gradient(145deg,#ff9a55,#ff3d91 52%,#301a4a)!important;
+}
+#app .hero-art img{filter:none!important;mix-blend-mode:normal!important}
+#app .art-burst{
+ background:#ffe08a!important;color:#261431!important;
+ border:3px solid #fff!important;box-shadow:5px 5px 0 #ff3d91!important;
+ transform:rotate(9deg)!important;
+}
+#app .art-stamp{background:#121126!important;color:#55f2e8!important;border:1px solid #55f2e8!important}
+#app .comic-copy .cover-lines{background:linear-gradient(145deg,rgba(255,61,145,.92),rgba(49,25,77,.96))!important}
+#app .comic-copy .cover-lines b{color:#fff!important;text-shadow:3px 3px 0 #251333!important}
+#app .comic-copy .cover-kicker,#app .comic-copy .cover-edition{color:#ffe08a!important}
+#app .sec{border-color:rgba(255,255,255,.16)!important;position:relative!important}
+#app .sec:before{
+ content:"";position:absolute;top:0;left:0;width:74px;height:3px;
+ background:linear-gradient(90deg,#42e8e0,#ff3d91);
+}
+#app .sec h2,#app h2{
+ color:#fff!important;font-family:'Bebas Neue',Impact,sans-serif!important;
+ text-shadow:3px 3px 0 #ff3d91,-1px -1px 0 #42e8e0!important;
+ letter-spacing:.015em!important;
+}
+#app .slate{
+ display:inline-flex!important;padding:7px 11px!important;
+ background:rgba(13,10,27,.86)!important;border:1px solid rgba(66,232,224,.55)!important;
+ border-radius:2px!important;font-weight:900!important;letter-spacing:.17em!important;
+}
+#app .sub,#app .bio,#app p,#app .draft{color:#f0dfea!important}
+#app .card,#app .case,#app .board,#app .mat,#app .cl,#app .director-feature,
+#app .director-collage,#app .shoot,#app .metric-panel,#app .doc{
+ background:linear-gradient(145deg,rgba(51,29,69,.96),rgba(15,15,34,.98))!important;
+ border:1px solid rgba(255,255,255,.2)!important;border-radius:3px!important;
+ box-shadow:0 12px 32px rgba(0,0,0,.34),inset 0 1px rgba(255,255,255,.08)!important;
+}
+#app .card,#app .case,#app .cl,#app .mat{position:relative!important;overflow:hidden!important}
+#app .card:before,#app .case:before,#app .cl:before,#app .mat:before{
+ content:"";position:absolute;top:0;left:0;right:0;height:3px;
+ background:linear-gradient(90deg,#42e8e0,#ff3d91,#ff9a55);
+}
+#app .card:hover,#app .case:hover,#app .cl:hover,#app .mat:hover{
+ border-color:#ff3d91!important;transform:translateY(-3px);
+ box-shadow:0 0 0 1px #ff3d91,0 18px 40px rgba(0,0,0,.45)!important;
+}
+#app .card h3,#app .case h3,#app .board h3,#app .cl h3{
+ color:#fff!important;text-shadow:2px 2px 0 rgba(255,61,145,.45)!important;
+}
+#app .meta{color:#55f2e8!important}
+#app .about-poster{border-color:#fff0df!important;box-shadow:9px 9px 0 #ff3d91,15px 15px 0 #42e8e0!important}
+#app .metric-number{color:#ffe08a!important;text-shadow:3px 3px 0 #ff3d91!important}
+#app .metric-label{color:#55f2e8!important}
+#app .contact{
+ background:linear-gradient(145deg,#3b1c4c,#121329)!important;
+ border-top:2px solid #ff3d91!important;
+}
+#app .rows>*{border-color:rgba(255,255,255,.2)!important}
+#app a:not(.btn):hover{color:#55f2e8!important}
+footer{
+ background:#090a18!important;color:#e9d8e8!important;
+ border-top:2px solid #42e8e0!important;
+}
+#neon-sound-player .neon-toggle{
+ background:linear-gradient(135deg,#351b4a,#15132b)!important;
+ border:1px solid #ff3d91!important;box-shadow:4px 4px 0 #090914!important;
+}
+#neon-sound-player .neon-label b{color:#fff!important}
+#neon-sound-player .neon-label small{color:#55f2e8!important}
+@media(max-width:760px){
+ #app .hero{min-height:690px!important;padding:28px 20px 42px!important}
+ #app .hero:before{top:12px!important;right:12px!important;font-size:8px!important}
+ #app .hero h1{font-size:clamp(70px,17vw,116px)!important}
+ #app .hero-art{max-width:min(76vw,330px)!important}
+ #app .sec{padding-top:58px!important;padding-bottom:58px!important}
+ #app .grid{gap:24px!important}
+}
+@media(prefers-reduced-motion:reduce){#app .card:hover,#app .case:hover,#app .cl:hover,#app .mat:hover{transform:none}}
+</style>
+
 </body>
 </html>
