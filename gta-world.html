@@ -121,6 +121,22 @@ body.arabic .lead{margin-right:0;margin-left:auto}
   object-position:center;
   background:#090611;
 }
+
+/* Let photo frames follow each photo's natural proportions: no crop, no black bars */
+#photos .gallery figure{
+  display:block !important;
+  aspect-ratio:auto !important;
+  overflow:hidden;
+  background:transparent !important;
+}
+#photos .gallery figure img{
+  display:block;
+  width:100%;
+  height:auto !important;
+  min-height:0;
+  object-fit:initial !important;
+  background:transparent !important;
+}
 </style>
 </head>
 <body>
