@@ -122,6 +122,32 @@ body.arabic .lead{margin-right:0;margin-left:auto}
   background:#090611;
 }
 
+
+/* Full-bleed photo archive: remove dark padding/frame around original photos */
+#photos .photo-group .gallery{align-items:start}
+#photos .photo-group .gallery figure{
+  margin:0 !important;
+  padding:0 !important;
+  border:0 !important;
+  outline:0 !important;
+  box-shadow:none !important;
+  background:transparent !important;
+  overflow:visible !important;
+  aspect-ratio:auto !important;
+  display:block !important;
+}
+#photos .photo-group .gallery figure img{
+  display:block !important;
+  width:100% !important;
+  height:auto !important;
+  max-height:none !important;
+  object-fit:initial !important;
+  background:transparent !important;
+  border:0 !important;
+  box-shadow:none !important;
+}
+#photos .photo-group .gallery figcaption{margin:0}
+
 /* Let photo frames follow each photo's natural proportions: no crop, no black bars */
 #photos .gallery figure{
   display:block !important;
