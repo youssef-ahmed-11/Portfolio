@@ -195,7 +195,10 @@ const radio=$("radio"),btn=$("music-btn");btn.addEventListener("click",async()=>
  const originalText=new Map();
  function translatePage(ar){
   const set=(el,value)=>{if(!el)return;if(!originalText.has(el))originalText.set(el,el.textContent);el.textContent=value};
-  document.querySelectorAll(".menu a").forEach((el,i)=>set(el,ar?["⌂ الرئيسية","♟ العملاء","▣ أعمالي","★ عني","⇩ تحميل السيرة الذاتية"][i]:["⌂Home","♟Clients","▣My Work","★About Me","⇩Download CV"][i]));
+  document.querySelectorAll(".menu a").forEach((el,i)=>{
+   const node=[...el.childNodes].find(n=>n.nodeType===3&&n.textContent.trim());
+   if(node){if(!originalText.has(node))originalText.set(node,node.textContent);node.textContent=ar?["الرئيسية","العملاء","أعمالي","عني","تحميل السيرة الذاتية"][i]:originalText.get(node);}
+  });
   document.querySelectorAll(".mobile-nav a").forEach((el,i)=>set(el,ar?["الملف الشخصي","العملاء","المشاريع","تواصل"][i]:["PLAYER","ALLIES","MISSIONS","CONTACT"][i]));
   document.querySelectorAll(".cover-tag,.scroll,.ticker span,.eyebrow,h2,.lead,.panel h3,.card-top,.contact-link,.views small,.music small").forEach(el=>{if(!originalText.has(el))originalText.set(el,el.textContent);const old=originalText.get(el);set(el,ar?(arText[old]||old):old)});
   if(ar){
@@ -238,7 +241,14 @@ const radio=$("radio"),btn=$("music-btn");btn.addEventListener("click",async()=>
   translateSimple("#boards-list .card-top");
   translateSimple("#boards-list figcaption");
   translateSimple(".client-note");
-  translateSimple(".contact-link");
+  document.querySelectorAll(".contact-link").forEach(el=>{
+   if(!originalText.has(el))originalText.set(el,el.textContent);
+   const old=originalText.get(el);
+   if(!ar){el.textContent=old;return;}
+   if(el.id==="cv"){el.textContent="↓ تحميل السيرة الذاتية";return;}
+   const parts=old.split(" · ");const labels={"EMAIL":"البريد الإلكتروني","WHATSAPP":"واتساب","INSTAGRAM":"إنستجرام","LINKEDIN":"لينكدإن"};
+   el.textContent=(labels[parts[0]]||parts[0])+(parts[1]?" · "+parts.slice(1).join(" · "):"");
+  });
   translateSimple(".music button");
   translateSimple(".music small");
 
@@ -268,7 +278,7 @@ const radio=$("radio"),btn=$("music-btn");btn.addEventListener("click",async()=>
    const textNode=[...a.childNodes].find(n=>n.nodeType===3&&n.textContent.trim());
    if(textNode){
     if(!originalText.has(textNode))originalText.set(textNode,textNode.textContent);
-    const old=originalText.get(textNode).trim();
+    const old=originalText.get(textNode).trim().replace(/↗$/,"").trim();
     const translated=ar?(extra[old]||arText[old]||old):old;
     textNode.textContent=" "+translated+" ↗";
    }
