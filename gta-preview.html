@@ -2826,5 +2826,174 @@ footer{
 @media(prefers-reduced-motion:reduce){#app .card:hover,#app .case:hover,#app .cl:hover,#app .mat:hover{transform:none}}
 </style>
 
+
+<style id="gta-total-redesign-v3">
+/* TOTAL GTA WORLD: replace the editorial/comic language with a cinematic open-world game interface. */
+:root{
+ --gta-black:#080b0d;--gta-asphalt:#11191b;--gta-panel:#172326;--gta-panel2:#202b2d;
+ --gta-lime:#c7f36b;--gta-sun:#ffb15c;--gta-coral:#ff675e;--gta-blue:#66d9e8;
+ --gta-cream:#f3eee0;--gta-dim:#9eaaa4;--gta-line:rgba(199,243,107,.22);
+}
+html{background:var(--gta-black)!important;scroll-padding-top:78px}
+body{
+ background:
+  radial-gradient(ellipse at 78% 0%,rgba(255,112,85,.22),transparent 36%),
+  radial-gradient(ellipse at 8% 22%,rgba(102,217,232,.13),transparent 34%),
+  linear-gradient(180deg,#263638 0%,#121c1e 28%,#080b0d 75%)!important;
+ color:var(--gta-cream)!important;font-family:Inter,Arial,sans-serif!important;
+}
+body:before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.18;
+ background:repeating-linear-gradient(0deg,transparent 0 79px,rgba(255,255,255,.06) 80px),
+ repeating-linear-gradient(90deg,transparent 0 79px,rgba(255,255,255,.04) 80px)}
+body:after{opacity:.035!important}
+.nav{
+ min-height:68px!important;padding:12px clamp(16px,4vw,54px)!important;
+ background:rgba(6,10,11,.94)!important;border:0!important;border-bottom:1px solid var(--gta-line)!important;
+ box-shadow:0 8px 30px #0008!important;backdrop-filter:blur(16px)!important
+}
+.logo{font:900 22px/1 'Bebas Neue',Impact,sans-serif!important;letter-spacing:.18em!important;color:var(--gta-lime)!important;text-shadow:0 0 18px #c7f36b44!important}
+.nav nav{gap:clamp(12px,2vw,30px)!important}
+.nav nav a,.tabbar a{font:800 10px 'Space Mono',monospace!important;letter-spacing:.12em!important;color:#c6d0c8!important}
+.nav nav a:hover,.tabbar a:hover{color:var(--gta-lime)!important}
+.btn,.nav .btn{
+ border:1px solid var(--gta-lime)!important;border-radius:2px!important;
+ background:var(--gta-lime)!important;color:#101612!important;
+ box-shadow:4px 4px 0 #000!important;font:900 11px 'Space Mono',monospace!important;
+}
+.btn.red,.nav .btn.red{background:var(--gta-coral)!important;border-color:var(--gta-coral)!important;color:#111!important}
+.tabbar{background:#080d0f!important;border:0!important;border-top:1px solid var(--gta-line)!important;box-shadow:0 -8px 30px #0008!important}
+.wrap{max-width:1320px!important;padding-left:clamp(18px,4vw,58px)!important;padding-right:clamp(18px,4vw,58px)!important}
+#app .hero{
+ min-height:min(900px,calc(100svh - 68px))!important;padding:clamp(36px,7vw,100px)!important;
+ margin:0!important;border:0!important;border-bottom:1px solid var(--gta-line)!important;border-radius:0!important;
+ background:
+  linear-gradient(90deg,rgba(5,10,11,.95) 0%,rgba(5,10,11,.72) 42%,rgba(5,10,11,.05) 100%),
+  radial-gradient(ellipse at 76% 28%,#ffad6d 0%,#bd655d 17%,transparent 38%),
+  linear-gradient(145deg,#31494a,#142326 55%,#090e10)!important;
+ box-shadow:none!important;isolation:isolate!important
+}
+#app .hero:before{
+ content:"LOS SANTOS  •  CAIRO DISTRICT  •  PLAYER PROFILE"!important;
+ top:24px!important;left:clamp(18px,4vw,58px)!important;right:auto!important;
+ color:var(--gta-lime)!important;font:800 10px 'Space Mono',monospace!important;letter-spacing:.18em!important;
+ text-shadow:none!important
+}
+#app .hero:after{height:2px!important;background:linear-gradient(90deg,var(--gta-lime),var(--gta-sun),var(--gta-coral),transparent)!important}
+#app .hero h1{
+ max-width:900px!important;font:900 clamp(76px,14vw,190px)/.78 'Bebas Neue',Impact,sans-serif!important;
+ letter-spacing:-.035em!important;color:#f7f1df!important;text-shadow:5px 5px 0 #0a1112,9px 10px 0 #c7f36b!important
+}
+#app .hero .cred{font:italic clamp(18px,3vw,27px) Georgia,serif!important;color:var(--gta-sun)!important}
+#app .hero .roles{font:800 11px/2 'Space Mono',monospace!important;letter-spacing:.16em!important;color:#e1e8dd!important}
+#app .hero .rec{color:var(--gta-lime)!important;font:800 10px 'Space Mono',monospace!important}
+#app .hero .rec i{background:var(--gta-lime)!important;box-shadow:0 0 14px var(--gta-lime)!important}
+#app .hero-art{
+ border:1px solid #d6e4d0!important;border-radius:0!important;
+ box-shadow:18px 18px 0 #c7f36b,24px 24px 0 #081012!important;
+ background:#27383a!important;transform:rotate(2deg)!important
+}
+#app .hero-art img{filter:none!important;mix-blend-mode:normal!important}
+#app .art-burst{background:var(--gta-coral)!important;color:#101515!important;border:2px solid #f3eee0!important;box-shadow:5px 5px 0 #080b0d!important}
+#app .art-stamp{background:#080e10!important;color:var(--gta-lime)!important;border:1px solid var(--gta-lime)!important}
+#app .comic-copy .cover-lines{background:linear-gradient(145deg,#31494a,#101a1d)!important}
+#app .comic-copy .cover-lines b{color:var(--gta-lime)!important;text-shadow:4px 4px 0 #080b0d!important}
+#app .comic-copy .cover-kicker,#app .comic-copy .cover-edition{color:var(--gta-sun)!important}
+#app .mq{border-color:var(--gta-line)!important;background:#0a1112!important}
+#app .mq-t{font:900 25px 'Bebas Neue',Impact,sans-serif!important;letter-spacing:.13em!important;color:#eaf0e5!important}
+#app .mq-t b{color:var(--gta-lime)!important}
+#app .sec{padding:clamp(62px,8vw,112px) 0!important;border-color:var(--gta-line)!important;background:transparent!important}
+#app .sec:nth-of-type(even){background:linear-gradient(90deg,rgba(199,243,107,.035),transparent 70%)!important}
+#app .sec:before{width:110px!important;height:2px!important;background:linear-gradient(90deg,var(--gta-lime),transparent)!important}
+#app .head{margin-bottom:42px!important}
+#app .slate{display:inline-block!important;background:var(--gta-lime)!important;color:#111a15!important;padding:6px 10px!important;border:0!important;border-radius:0!important;font:900 9px 'Space Mono',monospace!important;letter-spacing:.16em!important}
+#app h2,#app .sec h2{font:900 clamp(52px,9vw,112px)/.86 'Bebas Neue',Impact,sans-serif!important;color:#f3eee0!important;text-shadow:4px 4px 0 #080b0d!important;letter-spacing:.01em!important}
+#app .sub{font:italic clamp(17px,2.5vw,22px) Georgia,serif!important;color:#aebbb1!important}
+#app .card,#app .case,#app .board,#app .mat,#app .cl,#app .director-feature,#app .director-collage,#app .shoot,#app .metric-panel,#app .doc{
+ background:linear-gradient(145deg,#202e30,#11191b 72%)!important;
+ border:1px solid rgba(214,232,218,.16)!important;border-radius:0!important;
+ box-shadow:0 14px 34px #0006!important
+}
+#app .card:before,#app .case:before,#app .cl:before,#app .mat:before{height:2px!important;background:linear-gradient(90deg,var(--gta-lime),var(--gta-sun),transparent)!important}
+#app .card h3,#app .case h3,#app .board h3,#app .cl h3,#app .sn b,#app .finfo h3{
+ color:#f4f0e3!important;font:900 clamp(28px,4vw,42px)/.95 'Bebas Neue',Impact,sans-serif!important;letter-spacing:.04em!important;text-shadow:2px 2px 0 #080b0d!important
+}
+#app .card p,#app .case dd,#app .finfo p,#app .bio p,#app p{color:#c7d0c8!important}
+#app .meta,#app .gt,#app .doc .k,#app .mat small{color:var(--gta-lime)!important;font:800 10px/1.8 'Space Mono',monospace!important;letter-spacing:.12em!important}
+#app .about-poster{background:linear-gradient(145deg,#d97853,#263f40 65%,#10191a)!important;border:1px solid #e8e5d7!important;box-shadow:12px 12px 0 var(--gta-lime),18px 18px 0 #080b0d!important;border-radius:0!important}
+#app .ap-name{color:#fff4de!important;text-shadow:4px 4px 0 #142123!important}
+#app .ap-name span:last-child{color:var(--gta-lime)!important}
+#app .facts{border-color:var(--gta-line)!important}
+#app .facts div{border-color:var(--gta-line)!important}
+#app .facts .meta{color:var(--gta-lime)!important}
+#app .tags span{background:#172426!important;border:1px solid var(--gta-line)!important;color:#e7eee5!important}
+#app .vid{border:1px solid #60766d!important;box-shadow:8px 8px 0 #080b0d!important}
+#app .play{background:var(--gta-lime)!important;border:2px solid #101717!important}
+#app .play:after{border-left-color:#101717!important}
+#app .gf{background:#172426!important;border:1px solid #40534b!important}
+#app .gi figcaption{color:#f3eee0!important}
+#app .gt{color:var(--gta-sun)!important}
+#app .shoot{border-color:var(--gta-line)!important;background:rgba(17,25,27,.7)!important}
+#app .fi{border-color:var(--gta-lime)!important}
+#app .fi:before{border-color:var(--gta-lime)!important;background:#11191b!important}
+#app .sn em{color:#aebbb1!important}
+#app .chev{border-color:var(--gta-lime)!important}
+#app .sc{color:var(--gta-sun)!important}
+#app .cl{background:#172426!important}
+#app .cl .go{color:var(--gta-lime)!important}
+#app .cl .bdg{background:var(--gta-coral)!important;color:#101515!important}
+#app .mat{border-left:2px solid var(--gta-lime)!important}
+#app .mat .ic{color:var(--gta-lime)!important}
+#app .mat b{color:#f3eee0!important}
+#app .metric-number{color:var(--gta-lime)!important;text-shadow:3px 3px 0 #080b0d!important}
+#app .metric-label{color:var(--gta-sun)!important}
+#app .contact{background:linear-gradient(135deg,#31494a,#101a1c 65%,#080b0d)!important;border-top:1px solid var(--gta-line)!important}
+#app .rows>*{border-color:var(--gta-line)!important;color:#f3eee0!important}
+#app .rows a:hover{color:var(--gta-lime)!important}
+footer{background:#070b0c!important;border-top:1px solid var(--gta-line)!important;color:#9eaaa4!important}
+#neon-sound-player .neon-toggle{background:#182628!important;border:1px solid var(--gta-lime)!important;box-shadow:4px 4px 0 #000!important}
+#neon-sound-player .neon-label b{color:#f3eee0!important}
+#neon-sound-player .neon-label small{color:var(--gta-lime)!important}
+a:focus-visible,button:focus-visible{outline-color:var(--gta-lime)!important}
+@media(max-width:760px){
+ #app .hero{min-height:760px!important;padding:78px 22px 54px!important;background:linear-gradient(180deg,rgba(5,10,11,.22),rgba(5,10,11,.9) 54%),radial-gradient(ellipse at 72% 20%,#d27d67,transparent 40%),linear-gradient(145deg,#31494a,#10191b)!important}
+ #app .hero h1{font-size:clamp(76px,19vw,126px)!important}
+ #app .hero-art{max-width:min(72vw,310px)!important;margin:24px auto 0!important}
+ #app .sec{padding:64px 0!important}
+ #app .grid,#app .cases{gap:22px!important}
+ #app .about-poster{min-height:390px!important}
+}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
+</style>
+<script id="gta-total-redesign-labels">
+(()=>{
+ const labels={
+  work:"MISSIONS",about:"PLAYER PROFILE",clients:"CONTACTS & CREW",
+  contact:"GET IN THE GAME",gallery:"THE CITY ARCHIVE"
+ };
+ Object.entries(labels).forEach(([id,label])=>{
+  const section=document.getElementById(id); if(!section)return;
+  const tag=section.querySelector(".slate"); if(tag)tag.textContent=label;
+ });
+ document.querySelectorAll("#app .nav nav a,#app .tabbar a").forEach(a=>{
+  const t=(a.textContent||"").trim().toLowerCase();
+  const map={work:"MISSIONS",about:"PLAYER",clients:"CREW",contact:"CONTACT"};
+  if(map[t])a.textContent=map[t];
+ });
+ const hero=document.querySelector("#app .hero");
+ if(hero && !hero.querySelector(".gta-save-label")){
+  const stamp=document.createElement("div");stamp.className="gta-save-label";
+  stamp.textContent="SAVE FILE 01  /  CREATIVE MODE";
+  hero.appendChild(stamp);
+ }
+})();
+</script>
+<style id="gta-save-label-style">
+#gta-save-label,.gta-save-label{
+ position:absolute!important;right:clamp(18px,4vw,58px)!important;bottom:22px!important;
+ color:#c7f36b!important;font:800 9px 'Space Mono',monospace!important;letter-spacing:.16em!important;
+ border:1px solid rgba(199,243,107,.35)!important;padding:8px 10px!important;background:#080d0dcc!important
+}
+</style>
+
 </body>
 </html>
