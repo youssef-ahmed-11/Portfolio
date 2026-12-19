@@ -205,9 +205,10 @@ body.arabic .lead{margin-right:0;margin-left:auto}
 body.arabic .identity h1 {font-family:'Roboto Condensed',sans-serif;font-weight:900;letter-spacing:0;line-height:1.08;}
 body.arabic .identity-location {letter-spacing:0;}
 @media(max-width:950px) { .cover {padding-inline:28px;}.cover-layout {grid-template-columns:minmax(0,1fr) minmax(0,.66fr);gap:24px;}.cover .menu {display:none;}.identity h1 {font-size:clamp(51px,9vw,79px);}.identity-role {font-size:clamp(22px,3.4vw,32px);} }
-@media(max-width:620px) { .cover {min-height:0;display:block;padding:86px 21px 87px;}.cover-top {left:21px;right:21px;top:19px;}.cover-layout {grid-template-columns:1fr;gap:21px;}.identity {grid-row:1;}.identity-location {margin-bottom:12px;}.identity h1 {font-size:clamp(50px,12vw,69px);}.identity-role {margin-top:11px;}.identity-intro {margin-top:12px;}.identity-stats {margin:17px 0 16px;padding:10px 2px;}.identity-stats li {padding:0 8px;}.identity-actions a {padding:0 10px;}.identity-portrait {max-width:210px;justify-self:center;margin-inline-end:0;}.cover-social {bottom:17px;left:21px;padding:5px 8px;}.scroll {display:none;}.cover .heli {display:none;}.cover .car {bottom:2%;height:12%;width:42%;}.music {position:absolute;inset:auto 21px 17px auto;padding:5px 8px;z-index:8;}.music small {display:none;}.music button {min-height:32px;} }
+@media(max-width:620px) { .cover {min-height:0;display:block;padding:86px 21px 87px;}.cover-top {left:21px;right:21px;top:19px;}.cover-layout {grid-template-columns:1fr;gap:21px;}.identity {grid-row:1;}.identity-location {margin-bottom:12px;}.identity h1 {font-size:clamp(50px,12vw,69px);}.identity-role {margin-top:11px;}.identity-intro {margin-top:12px;}.identity-stats {margin:17px 0 16px;padding:10px 2px;}.identity-stats li {padding:0 8px;}.identity-actions a {padding:0 10px;}.identity-portrait {max-width:210px;justify-self:center;margin-inline-end:0;}.cover-social {bottom:17px;left:21px;padding:5px 8px;}.scroll {display:none;}.cover .heli {display:none;}.cover .car {bottom:2%;height:12%;width:42%;}}
 @media(max-width:390px) { .identity-portrait {width:56%;}.identity-stats strong {font-size:21px;}.identity-actions {gap:8px;}.identity-actions a {font-size:14px;} }
 </style>
+<style>#about .profile-grid{grid-template-columns:minmax(0,1fr)}</style>
 </head>
 <body>
 <header class="cover" id="home">
@@ -229,15 +230,14 @@ body.arabic .identity-location {letter-spacing:0;}
    </ul>
    <div class="identity-actions"><a href="#work"><span aria-hidden="true">▶</span><span data-hero-ar="شوف الريلز">Watch the reels</span></a><a href="assets/cv/Yousef-Ahmed-CV.pdf" download><span aria-hidden="true">↓</span><span data-hero-ar="تحميل السيرة الذاتية">Download CV</span></a></div>
   </div>
-  <figure class="identity-portrait"><img src="assets/IMG_3708.png" alt="Yousef Ahmed" width="1186" height="1186" fetchpriority="high"></figure>
+  <figure class="identity-portrait"><img src="assets/hero-portrait-800.webp" srcset="assets/hero-portrait-360.webp 360w, assets/hero-portrait-800.webp 800w" sizes="(max-width: 390px) 56vw, (max-width: 620px) 210px, (max-width: 950px) 36vw, 31vw" alt="Yousef Ahmed" width="800" height="800" fetchpriority="high"></figure>
  </div>
  <div class="cover-social"><a id="yt" href="https://youtube.com" target="_blank" rel="noopener">▶</a><a id="ig" href="https://instagram.com" target="_blank" rel="noopener">◎</a><a href="https://tiktok.com" target="_blank" rel="noopener">♪</a><a id="li" href="https://linkedin.com" target="_blank" rel="noopener">in</a></div>
  <div class="scroll" aria-hidden="true">SCROLL TO EXPLORE ↓</div>
-<div class="music"><button id="music-btn" type="button">♫ SOUND ON</button><small>PORTFOLIO RADIO</small><audio id="radio" preload="none" loop src="assets/AUDIO-2026-12-08-04-44-36.mp3"></audio></div>
 </header>
 <div class="ticker"><div><span>VICE CITY CREATIVE FILES</span><b>✦</b><span>CONTENT CREATOR</span><b>✦</b><span>REEL DIRECTOR</span><b>✦</b><span>STORYTELLER</span><b>✦</b><span>VICE CITY CREATIVE FILES</span><b>✦</b><span>CONTENT CREATOR</span><b>✦</b><span>REEL DIRECTOR</span><b>✦</b><span>STORYTELLER</span><b>✦</b></div></div>
 <main id="world">
-<section class="section" id="about"><div class="inner"><span class="eyebrow">PLAYER PROFILE · LEVEL 01</span><h2>Meet the player</h2><p class="lead">Every great story starts with a point of view. Get to know the mind behind the missions.</p><div class="profile-grid"><div class="profile-pic"><img src="assets/IMG_3708.png" alt="Yousef Ahmed"></div><div class="panel"><h3>How it all started</h3><p id="bio"></p><div class="chips" id="roles"></div><h3 style="margin-top:26px">Player stats</h3><div class="chips" id="services"></div></div></div></div></section>
+<section class="section" id="about"><div class="inner"><span class="eyebrow">PLAYER PROFILE · LEVEL 01</span><h2>Meet the player</h2><p class="lead">Every great story starts with a point of view. Get to know the mind behind the missions.</p><div class="profile-grid"><div class="panel"><h3>How it all started</h3><p id="bio"></p><div class="chips" id="roles"></div><h3 style="margin-top:26px">Player stats</h3><div class="chips" id="services"></div></div></div></div></section>
 <section class="section" id="clients"><div class="inner"><span class="eyebrow">CHARACTER SELECT · LEVEL 03</span><h2>Allies & collaborators</h2><p class="lead">The brands and teams that have been part of the journey.</p><div class="client-grid" id="clients-list"></div></div></section>
 <section class="section" id="work"><div class="inner"><span class="eyebrow">MISSIONS · LEVEL 02</span><h2>Mission select</h2><p class="lead">A selection of films, reels and visual stories from the creative archive.</p><div class="video-grid" id="projects"></div></div></section>
 <section class="section" id="strategy"><div class="inner"><span class="eyebrow">MISSION BRIEFING · LEVEL 04</span><h2>Case Study</h2><p class="lead">The thinking, research and creative decisions behind selected campaigns.</p><div id="cases"></div></div></section>
@@ -247,6 +247,7 @@ body.arabic .identity-location {letter-spacing:0;}
 </main>
 <footer>GRAND THEFT AUTO: YOUSEF AHMED · LOS SANTOS TO CAIRO · © <span id="year"></span></footer>
 <nav class="mobile-nav"><a href="#about">PLAYER</a><a href="#clients">ALLIES</a><a href="#work">MISSIONS</a><a href="#contact">CONTACT</a></nav>
+<div class="music"><button id="music-btn" type="button">♫ SOUND ON</button><small>PORTFOLIO RADIO</small><audio id="radio" preload="none" loop src="assets/AUDIO-2026-12-08-04-44-36.mp3"></audio></div>
 <script src="content.js"></script>
 <script>
 (()=>{const S=window.SITE||((typeof SITE!=="undefined")?SITE:{});const $=id=>document.getElementById(id);const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));const yt=u=>{let m=String(u||"").match(/(?:youtu\.be\/|youtube\.com\/(?:shorts\/|embed\/|watch\?v=))([\w-]{6,})/);return m?m[1]:""};const link=(u,t)=>u?'<a href="'+esc(u)+'" target="_blank" rel="noopener">'+esc(t)+'</a>':"";
